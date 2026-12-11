@@ -6,7 +6,7 @@ Last built 11 Dec 2026; updated 12 Dec 2026 (Brisbane). AI-assisted work; no per
 
 - Method checks: Wales fort reader gate PASS; Lloyd's pilot 1 FAIL, pilot 2 PASS; N17 reader gate PASS; P15 control PASS. NRM record check done [derived: summary of the lines below].
 - Nulls: Tarmon West; N17 follow-up (0 candidates); P15 B4 (already linked) [derived: summary of the lines below].
-- Leads still open: the Gerlach source text, the Wales open candidate, 3 LIKELY and 6 POSSIBLE Irish notices (P12), and two printed texts (P15 B3a, and P1, weaker) [derived: summary of the lines below].
+- Leads still open: the Wales open candidate, 3 LIKELY and 6 POSSIBLE Irish notices (P12), and two printed texts (P15 B3a, and P1, weaker) [derived: summary of the lines below].
 - Filed on Zenodo 11-12 Dec 2026: eight old measurements rechecked against modern data (Australian and South American compass readings, Plassey, Wallal, Arthur's Seat, Challenger, One Ton Depot, Neumayer), each a check, filed, not peer reviewed [derived: summary of the lines below].
 
 ## Archaeology and landscape
@@ -27,7 +27,7 @@ Last built 11 Dec 2026; updated 12 Dec 2026 (Brisbane). AI-assisted work; no per
 
 ## Sources of old texts
 
-- **Lead: the source of Gerlach's cipher recipes (Wellcome MS.309).** Gerlach's pp.20-29 and pp.40-104 are the same work as the pseudo-Lullian tract printed by Figulus in 1608 [sourced: O12]. An independent check found it to be the same work in a different redaction, close to word for word only in parts (pp.69-98 in part, pp.99-106) [derived: O13]. The same tract was printed without a name in Aureum vellus (1598); Gerlach (by 1572) is still the earliest witness found [sourced: O14]. Prior art: no scholar found who links the tract to MS.309 as far as checked, but Google Books, HathiTrust and the Llull DB (needs a sign-in) were not searched. Prior art stays open [sourced: O14].
+- **Check: the source of Gerlach's cipher recipes (Wellcome MS.309). Not first: Gilles Maranda identified it first.** Gilles Maranda's Zenodo deposit of 4 Nov 2026 ([10.5281/zenodo.23949770](https://doi.org/10.5281/zenodo.23949770)) already names the printed parallels: "Parts of the cipher text have printed parallels (B. Figulus, Thesaurinella Olympica aurea tripartita, 1608; J. Tancke, Promptuarium Alchemiae, 1614; and later prints)". His transcription matches MS pp.40-106 to the pseudo-Lullian tract printed by Figulus (1608, pp.112-143) and pp.49-86 to a text in Tancke (1610) [sourced: O19]. Our own check agrees: the same work in a different redaction, close to word for word only in parts (pp.69-98 in part, pp.99-106) [derived: O13]. Our addition is only the supporting counts with controls (Cyphersolver PR #1832) and the unnamed printing of part of the tract in Aureum vellus (1598), which his deposit does not name [sourced: O14, O19]. Our 11 Dec note also tied pp.20-29 to the same print [sourced: O12]; a word search of his transcription finds no printed parallel marked for MS 20-29, so that link may also be ours, but this was not checked further [measured: O19]. Correction, 12 Dec 2026: this line said on 11 Dec that no scholar was found linking the tract to MS.309. That was wrong; our prior-art search missed Maranda's deposit [sourced: O19].
 
 ## Sky survey
 
@@ -69,3 +69,4 @@ All files below are hash-checked against their stamped MANIFEST.sha256.
 - O16: /home/claude/aimB/n17_followup_v1_0/verdict/VERDICT_v1_0.md (stamp 11 Dec 2026 03:25:45Z)
 - O17: Zenodo API records 25091035, 25091357 and 25092766 (filed 11 Dec 2026), fetched 12 Dec 2026; copies in sources/zenodo/filed_11-12Dec2026/. Not stamped before this update.
 - O18: Zenodo API records 25106934, 25106998, 25107009, 25107019 and 25107082 (filed 12 Dec 2026), fetched 12 Dec 2026; same folder. Not stamped before this update.
+- O19: Zenodo 23949770 (Maranda, created 4 Nov 2026), description and TRANSCRIPTION_v13.md lines 52-53, read 12 Dec 2026; copies in /home/claude/corrections_12Dec_v1_0/ (stamp corrections_12Dec_v1_0/stamps, Sectigo 11 Dec 2026 23:16:57 GMT).

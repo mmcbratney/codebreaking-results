@@ -8,6 +8,8 @@ Last built 11 Dec 2026 (Brisbane).
 
 Updated 12 Dec 2026: Mazzini 1859 cipher postscript (PR #1935, under review, decoded, not read) and the quemnovit1627 key confirmation (PR #1785, merged) in CIPHERS.md; three maths results in MATHS.md and eight old measurements rechecked in OTHER.md, all filed on Zenodo on 11-12 Dec 2026, not peer reviewed.
 
+Corrections, 12 Dec 2026: four items are not first. The Gerlach MS.309 source text was identified first by Gilles Maranda (Zenodo 23949770, 4 Nov 2026; OTHER.md); Capponi doc. 8 was read first by Jonathan Shobrook (Zenodo 24426768, 21 Nov 2026; CIPHERS.md); A398794 a(30)-a(33) were deposited first by Omar Javier Said Duran (Zenodo 25061681, 10 Dec 2026; our values agree), and the A352322 conjecture was claimed proved by Tony Newton (Zenodo 24419487, 21 Nov 2026) before our numerical check (MATHS.md).
+
 ## Read this first
 
 - The transcriptions, keys, readings, programs and checks were made by AI models under my direction. **No person checked each record by hand.**

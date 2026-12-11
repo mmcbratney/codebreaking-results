@@ -26,7 +26,7 @@ Last built 11 Dec 2026; updated 12 Dec 2026 (Brisbane). AI-assisted work; no per
 | [A400127](https://oeis.org/A400127) | One term appended [sourced: M4] | not filed [sourced: M3] |
 | [A395914](https://oeis.org/A395914) | Three terms appended [sourced: M4] | not filed [sourced: M3] |
 | [A372430](https://oeis.org/A372430) | Comment only; DATA unchanged [sourced: M4] | not filed [sourced: M3] |
-| [A352322](https://oeis.org/A352322) | Comment only; DATA unchanged [sourced: M4] | not filed [sourced: M3] |
+| [A352322](https://oeis.org/A352322) | Comment only; DATA unchanged [sourced: M4]. Not first: see the A352322 note below | not filed [sourced: M3] |
 | [A027697](https://oeis.org/A027697) | Optional pointer to A130911; not a new result (our check to 2*10^10 is far below the 10^19 already reached there) [sourced: M4] | not filed [sourced: M3] |
 
 How many new terms each DATA extension adds was not counted for this page.
@@ -48,6 +48,12 @@ How many new terms each DATA extension adds was not counted for this page.
 - Proofs of 5 conjectures (A397588, A394407, A394815, A394399, A394757), each brute-forced and read line by line by an isolated AI checker: 5 of 5 OK [measured]. Not filed. An AI check is not a referee's check.
 - A365339: conjecture checked for every n from 31,957 to 2,000,000,000 by two C programs, 0 mismatches [measured]. A check to a bound is not a proof.
 - Deposited: [10.5281/zenodo.25084620](https://doi.org/10.5281/zenodo.25084620) (Zenodo v2 of the OEIS record) [sourced].
+
+## Prior work and corrections (12 Dec 2026)
+
+- **A398794 a(30)-a(33): not first.** Omar Javier Said Duran deposited a(1)-a(40) of this sequence (his a_{5,1}(n)) on Zenodo on 10 Dec 2026 at 16:16 UTC: [10.5281/zenodo.25061681](https://doi.org/10.5281/zenodo.25061681). Our terms were deposited on 11 Dec 2026 at 09:34 UTC, about 17 hours later, so they came after his. The values agree: a(30)-a(33) = 6394013, 13089015, 26742649, 54529224 in both, and a(1)-a(33) are identical [measured: /home/claude/corrections_12Dec_v1_0/VERIFY_A398794_v1_0.txt]. Ours, made by a different method (brute force and a residue-class tree), is an independent confirmation of his terms, not a first. He also gives a(34)-a(40).
+- **A352322 "Conjecture verified up to 4*10^9": not first in substance.** Tony Newton's preprint of 21 Nov 2026, [10.5281/zenodo.24419487](https://doi.org/10.5281/zenodo.24419487), claims a proof of Eldar's conjecture that the longest run of greedy Pell-Niven numbers is three (and of the lazy companion, A352345). It says it is not yet independently reviewed. Our check to 4*10^9 (deposited 10 Dec 2026) only checks numerically a statement already claimed proved; it extends the direct range (his direct check reaches 10^6, Eldar's 2*10^8) and nothing more [sourced: Zenodo 24419487, read 12 Dec 2026].
+- The checks above were done with AI tools; no person checked each record by hand.
 
 ## Filed on Zenodo, 11 and 12 Dec 2026 (not peer reviewed)
 
