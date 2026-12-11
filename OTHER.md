@@ -1,12 +1,13 @@
 # Other leads and checks, nulls included
 
-Last built 11 Dec 2026 (Brisbane). AI-assisted work; no person checked each record by hand. Each line says plainly whether it is a lead, a null or a check. None of these is a find. No site coordinates are given.
+Last built 11 Dec 2026; updated 12 Dec 2026 (Brisbane). AI-assisted work; no person checked each record by hand. Each line says plainly whether it is a lead, a null or a check. None of these is a find. No site coordinates are given.
 
 ## Bottom line
 
 - Method checks: Wales fort reader gate PASS; Lloyd's pilot 1 FAIL, pilot 2 PASS; N17 reader gate PASS; P15 control PASS. NRM record check done [derived: summary of the lines below].
 - Nulls: Tarmon West; N17 follow-up (0 candidates); P15 B4 (already linked) [derived: summary of the lines below].
 - Leads still open: the Gerlach source text, the Wales open candidate, 3 LIKELY and 6 POSSIBLE Irish notices (P12), and two printed texts (P15 B3a, and P1, weaker) [derived: summary of the lines below].
+- Filed on Zenodo 11-12 Dec 2026: eight old measurements rechecked against modern data (Australian and South American compass readings, Plassey, Wallal, Arthur's Seat, Challenger, One Ton Depot, Neumayer), each a check, filed, not peer reviewed [derived: summary of the lines below].
 
 ## Archaeology and landscape
 
@@ -33,6 +34,19 @@ Last built 11 Dec 2026 (Brisbane). AI-assisted work; no person checked each reco
 - **Check: N17 blind reader gate for faint nebula shells round hot stars (DSS2 red), PASS.** Known planetary nebulae called: 20 of 20 (19 LIKELY, 1 POSSIBLE). Blank fields called: 0 of 20. Target stars: 0 LIKELY, 3 POSSIBLE of 60 [measured: O15].
 - **Null: N17 follow-up of the 3 POSSIBLE stars.** One is a catalogued galaxy (not first); two are artefacts (one plate or Galactic background only). 0 candidates [measured: O16].
 
+## Old measurements rechecked (filed on Zenodo, 11 and 12 Dec 2026)
+
+"Filed" means deposited on Zenodo, which does not review content: filed, not peer reviewed. Source for each line: the Zenodo record, read from the Zenodo API on 12 Dec 2026 (O17, O18).
+
+- **Check: Explorers' compass readings, Australia 1817-1875, against HISTMAG.** Filed 2026-12-11. 79 dated declination readings from the published journals of ten land explorers (Project Gutenberg editions, not manuscripts). Under a matching rule frozen first, 61 are not in HISTMAG; shuffle test against gufm1 0 of 5,000 at two seeds. Candidate additions, not confirmed records [sourced: O17]. Filed, not peer reviewed: [10.5281/zenodo.25091035](https://doi.org/10.5281/zenodo.25091035). AI-checked; no person checked each record by hand.
+- **Check: Plassey 1757 battlefield against satellite water masks.** Filed 2026-12-11. Of the battlefield as Rennell mapped it (1781), 22.6% (range 15.5-30.0%) has been in the Bhagirathi at some point; 12.6% under water in 2011. A floor, not a full measure [sourced: O17]. Filed, not peer reviewed: [10.5281/zenodo.25091357](https://doi.org/10.5281/zenodo.25091357). AI-checked; no person checked each record by hand.
+- **Check: Wallal 1922 eclipse plates re-reduced with Gaia DR3.** Filed 2026-12-11. Light deflection at the limb 1.825" ± 0.251" against Einstein's 1.75"; the catalogue swap moves the published value by only -0.009". Not a sharper test of general relativity: plate-measuring noise is the limit [sourced: O17]. Filed, not peer reviewed: [10.5281/zenodo.25092766](https://doi.org/10.5281/zenodo.25092766). AI-checked; no person checked each record by hand.
+- **Check: Arthur's Seat 1855 plumb-line experiment recomputed.** Filed 2026-12-12. With modern terrain out to 20 km, fitted to James and Clarke's observations: mean Earth density 5.20 ± 0.12 (rock density 2.75 assumed), against 5.316 in 1856 and the modern 5.513 [sourced: O18]. Filed, not peer reviewed: [10.5281/zenodo.25106934](https://doi.org/10.5281/zenodo.25106934). AI-checked; no person checked each record by hand.
+- **Check: HMS Challenger soundings (1872-76) against GEBCO.** Filed 2026-12-12. 315 of 486 usable soundings (64.8%) within 10% of GEBCO; good in deep water, poor in shallow. A measurement, not a find [sourced: O18]. Filed, not peer reviewed: [10.5281/zenodo.25106998](https://doi.org/10.5281/zenodo.25106998). AI-checked; no person checked each record by hand.
+- **Check: South American compass readings (1799-1857) against HISTMAG and gufm1.** Filed 2026-12-12. Of 78 readings (Humboldt, MacRae, Gilliss, Page), 21 are not in HISTMAG and 9 are near but different. Candidate additions, not confirmed records; Page's readings flagged as suspect [sourced: O18]. Filed, not peer reviewed: [10.5281/zenodo.25107009](https://doi.org/10.5281/zenodo.25107009). AI-checked; no person checked each record by hand.
+- **Check: One Ton Depot (1911) ice-flow estimate.** Filed 2026-12-12. Traced with the ITS_LIVE velocity map: about 78 km down-flow (range 70-86 km), reaching today's ice front about AD 2250. An estimate, not a find; more likely an underestimate. No position is given here [sourced: O18]. Filed, not peer reviewed: [10.5281/zenodo.25107019](https://doi.org/10.5281/zenodo.25107019). AI-checked; no person checked each record by hand.
+- **Check: Neumayer's magnetic survey of Victoria (1858-64).** Filed 2026-12-12. 239 station entries transcribed, 153 placed by gazetteer rules; none in HISTMAG under our rule; median difference from gufm1 0.30° against 0.63° for the best 1% of 5,000 shuffles (p = 0.0002) [sourced: O18]. Filed, not peer reviewed: [10.5281/zenodo.25107082](https://doi.org/10.5281/zenodo.25107082). AI-checked; no person checked each record by hand.
+
 ## Sources
 
 All files below are hash-checked against their stamped MANIFEST.sha256.
@@ -53,3 +67,5 @@ All files below are hash-checked against their stamped MANIFEST.sha256.
 - O14: /home/claude/gerlach_source185/prior2_v1_0/PRIOR_ART_ADDENDUM_v1_0.md (Sectigo 11 Dec 2026 04:39:37 GMT)
 - O15: /home/claude/aimB/n17_v1_0/score/SCORE_v1_0.txt (stamp 10 Dec 2026 15:11:58Z)
 - O16: /home/claude/aimB/n17_followup_v1_0/verdict/VERDICT_v1_0.md (stamp 11 Dec 2026 03:25:45Z)
+- O17: Zenodo API records 25091035, 25091357 and 25092766 (filed 11 Dec 2026), fetched 12 Dec 2026; copies in sources/zenodo/filed_11-12Dec2026/. Not stamped before this update.
+- O18: Zenodo API records 25106934, 25106998, 25107009, 25107019 and 25107082 (filed 12 Dec 2026), fetched 12 Dec 2026; same folder. Not stamped before this update.

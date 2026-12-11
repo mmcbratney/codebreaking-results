@@ -1,6 +1,6 @@
 # Gaps: items not traced to a time-stamped file
 
-Last built 11 Dec 2026 (Brisbane). These figures or facts exist in unstamped files, PR titles or upstream profiles, but no hash-checked stamped file holding them was found by tools/trace2.py and tools/trace3.py. They are left off the pages until a stamped source is found or made.
+Last built 11 Dec 2026; updated 12 Dec 2026 (Brisbane). These figures or facts exist in unstamped files, PR titles or upstream profiles, but no hash-checked stamped file holding them was found by tools/trace2.py and tools/trace3.py. They are left off the pages until a stamped source is found or made.
 
 ## Cipher figures (CIPHERS.md)
 
@@ -37,3 +37,5 @@ Last built 11 Dec 2026 (Brisbane). These figures or facts exist in unstamped fil
 - The new Zenodo cipher omnibus (v4.0, folder /home/claude/zen_omnibus_v4) was still being built when this page was made; its DOI is not known and it is not cited.
 - The project's EN-DECISIONS files (merged and PR lines) could not be read from this agent (no Projects tool). PR facts were taken from GitHub instead. A cross-check against EN-DECISIONS is still to do.
 - How many new terms each OEIS DATA extension adds was not counted.
+- Added 12 Dec 2026: the figures for the eleven Zenodo records filed on 11 and 12 Dec 2026 (MATHS.md, OTHER.md) are taken from the Zenodo descriptions, not traced to the stamped working folders; the API copies (sources/zenodo/filed_11-12Dec2026/) are first stamped with this update.
+- Added 12 Dec 2026: quemnovit1627, PR #1785 figures (0.875 against 0.548, 16 of 16) come from the Cyphersolver NOTES.md on main at 6d72874, an upstream file not stamped by us before this update.

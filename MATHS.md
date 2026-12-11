@@ -1,6 +1,6 @@
 # Maths: OEIS submissions
 
-Last built 11 Dec 2026 (Brisbane). AI-assisted work; no person checked each value by hand.
+Last built 11 Dec 2026; updated 12 Dec 2026 (Brisbane). AI-assisted work; no person checked each value by hand.
 
 ## Bottom line
 
@@ -48,3 +48,17 @@ How many new terms each DATA extension adds was not counted for this page.
 - Proofs of 5 conjectures (A397588, A394407, A394815, A394399, A394757), each brute-forced and read line by line by an isolated AI checker: 5 of 5 OK [measured]. Not filed. An AI check is not a referee's check.
 - A365339: conjecture checked for every n from 31,957 to 2,000,000,000 by two C programs, 0 mismatches [measured]. A check to a bound is not a proof.
 - Deposited: [10.5281/zenodo.25084620](https://doi.org/10.5281/zenodo.25084620) (Zenodo v2 of the OEIS record) [sourced].
+
+## Filed on Zenodo, 11 and 12 Dec 2026 (not peer reviewed)
+
+"Filed" means deposited on Zenodo, which does not review content. Source for every row: the Zenodo record, title and description read from the Zenodo API on 12 Dec 2026 (Z2). AI-checked; no person checked each record by hand.
+
+| Filed | What | Key figure | Record |
+|---|---|---|---|
+| 2026-12-11 | Width bounds for two open 11-omino rectangle-tiling cases (fcf040, f8f880; drakou111 Rectifiable Polyominoes catalogue). Two separately written solvers agree on every width; no open case is settled and no tiling was found. AI-checked; no person checked each record by hand. | fcf040: no rectangle of width 45 or less, so at least 230 copies (catalogue: at least 201); f8f880: no rectangle of width 37 or less, so at least 152 copies [sourced: Z2] | Filed, not peer reviewed: [10.5281/zenodo.25092012](https://doi.org/10.5281/zenodo.25092012) |
+| 2026-12-11 | Proof that [A403328](https://oeis.org/A403328)(n) = [A403267](https://oeis.org/A403267)(n) for all n >= 7 (maximum permanent of Hessenberg-Toeplitz matrices on 1..n+1), settling Fatih Sik's conjecture on A403328. An isolated AI referee found no error; no person has refereed it. AI-checked; no person checked each record by hand. | All n >= 7; two independent programs agree for n = 2..120 [sourced: Z2] | Preprint, filed, not peer reviewed: [10.5281/zenodo.25092096](https://doi.org/10.5281/zenodo.25092096) |
+| 2026-12-12 | New term and bound for [A401614](https://oeis.org/A401614) (minimal self-describing skyline). Two exhaustive searches; both reproduce all 36 published terms. Confirms a(n+1) >= a(n)+2 at n = 35 and 36: a term check, not a proof. AI-checked; no person checked each record by hand. | a(36) = 126; a(37) >= 128 [sourced: Z2] | Filed, not peer reviewed; not accepted by the OEIS: [10.5281/zenodo.25106856](https://doi.org/10.5281/zenodo.25106856) |
+
+## Sources for the 12 Dec additions
+
+- Z2: Zenodo API records 25092012, 25092096 and 25106856, fetched 12 Dec 2026; copies in sources/zenodo/filed_11-12Dec2026/. Not stamped before this update.

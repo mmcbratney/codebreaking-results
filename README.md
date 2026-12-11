@@ -6,6 +6,8 @@ Malcolm McBratney (Brisbane, Australia), working with AI agents (chiefly Claude,
 
 Last built 11 Dec 2026 (Brisbane).
 
+Updated 12 Dec 2026: Mazzini 1859 cipher postscript (PR #1935, under review, decoded, not read) and the quemnovit1627 key confirmation (PR #1785, merged) in CIPHERS.md; three maths results in MATHS.md and eight old measurements rechecked in OTHER.md, all filed on Zenodo on 11-12 Dec 2026, not peer reviewed.
+
 ## Read this first
 
 - The transcriptions, keys, readings, programs and checks were made by AI models under my direction. **No person checked each record by hand.**
