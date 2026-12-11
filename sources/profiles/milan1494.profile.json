@@ -1,0 +1,542 @@
+{
+ "schema_version": 1,
+ "target": "milan1494",
+ "title": "Giovan Battista Ridolfi (Milan, October 1494) and Piero Alamanni (Vigevano, April 1494) to Piero de' Medici, in the key sheet ASF MAP LXXII 183",
+ "documents": [
+  {
+   "id": "map74-112-115",
+   "read": "read in part",
+   "shelfmark": "ASF, Mediceo avanti il Principato, LXXIV docs. 112 (c. 256r), 113 (c. 257r-v), 115 (c. 263r)",
+   "date": "16, 21 and 30 Oct 1494",
+   "year": 1494,
+   "country": "Italy",
+   "route": "Giovan Battista Ridolfi (Milan) -> Piero di Lorenzo de' Medici (Florence)",
+   "language": "Italian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves; the contributor found none in print."
+   },
+   "length": {
+    "tokens": 1092,
+    "unit": "symbols",
+    "measured": false,
+    "file": "aaymeloglu/ridolfi-transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "the contributor's transcription from the ASF MAP images (1272 px), made twice by AI agents (the second blind, frozen and hashed before reconciling), reviewed by a second model on 70 spot checks; the project compared line 4 of doc. 112 c. 256r with the image (about 45 signs agree)",
+    "image_quality": "fair",
+    "notes": "Three letters; 283 cipher words, 1,092 signs between clear passages, counted by aaymeloglu/own_decode.py."
+   },
+   "places": {
+    "from": "Milan",
+    "to": "Florence"
+   }
+  },
+  {
+   "id": "map74-96",
+   "read": "read in part",
+   "shelfmark": "ASF, Mediceo avanti il Principato, LXXIV doc. 96, cc. 220-221",
+   "date": "26 Apr 1494",
+   "year": 1494,
+   "country": "Italy",
+   "route": "Piero Alamanni (Vigevano) -> Piero di Lorenzo de' Medici (Florence)",
+   "language": "Italian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves; the contributor found none in print."
+   },
+   "length": {
+    "tokens": 371,
+    "unit": "symbols",
+    "measured": false,
+    "file": "aaymeloglu/alamanni-transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "the contributor's transcription from the ASF MAP images (1272 px), made twice by AI agents (the second blind, frozen and hashed before reconciling), reviewed by a second model on 70 spot checks; the project compared line 4 of doc. 112 c. 256r with the image (about 45 signs agree)",
+    "image_quality": "fair",
+    "notes": "One letter; 91 cipher units, 371 signs (the contributor's provisional word count); cipher from c. 220v line 6 to c. 221v."
+   },
+   "places": {
+    "from": "Vigevano",
+    "to": "Florence"
+   }
+  },
+  {
+   "id": "bncf-gc29104-5v",
+   "read": "read in part",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.104, c. 5v (letter cc. 5r-6v)",
+   "date": "24 Feb 1492 (1491 Florentine style)",
+   "year": 1492,
+   "country": "Italy",
+   "route": "Piero Alamanni (Rome) -> Niccolò Michelozzi (Naples)",
+   "language": "Italian and Latin",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf; no printed text found (Figliuolo and Marcotti 2004 index lists no Alamanni letter of 24 Feb 1492; its notes not read)."
+   },
+   "length": {
+    "tokens": 51,
+    "unit": "symbols",
+    "measured": false,
+    "file": "alamanni1492/signs.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Andrew Beling's AI agents from the BNCF teca image of c. 5v (879 px served), three readers, two of them before seeing signs.tsv (PR #1579); the review compared inserts B and C with the same image",
+    "image_quality": "fair",
+    "notes": "Four short inserts (9, 8, 30 and 4 signs) in a clear letter; catalogue 2216. Length: --measure gives 55 tokens, which include the 4 insert labels."
+   },
+   "places": {
+    "from": "Rome",
+    "to": "Naples"
+   }
+  },
+  {
+   "id": "map18-211",
+   "read": "read in part",
+   "shelfmark": "ASF, Mediceo avanti il Principato, XVIII doc. 211 (marked 242; recto image id 20865), not XVII doc. 211 as lead 2312 has it",
+   "date": "undated (s. d. in the inventory); about 1492-94 by the context, not checked",
+   "year": "unknown",
+   "country": "Italy",
+   "route": "Piero di Lorenzo de' Medici (per the inventory) -> a Florentine ambassador (the inventory: at the French court; the clear text names 'el Pontano', which points to Naples, not followed up)",
+   "language": "Italian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf or its verso; Desjardins, Négociations I (1859) searched by the contributor without result."
+   },
+   "length": {
+    "tokens": 287,
+    "unit": "symbols",
+    "measured": false,
+    "file": "piero2312/transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Andrew Beling's AI agents from the ASF image (1272 px), with a third agent's blind reading of lines 2 and 7 (93 of 94 signs agree) (PR #1581); the review looked at the leaf (image A0000485 of filza XVIII) and the clear words around the cipher",
+    "image_quality": "fair",
+    "notes": "Eight mixed lines in the lower half of the recto; 69 cipher words; lead 2312. Length: --measure gives 299 tokens, which include the header and the 10 group labels; 287 sign labels, nulls and doubtful signs included."
+   },
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic sign alphabet with up to three signs a letter, word signs (et, che, per, io, tu, voi, noi, quando, come, titles), nulls and numbers from 10 for names, per the key sheet MAP LXXII 183; six signs for doubled consonants and a sign for non are not on the sheet.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "notes": "The sheet gives the sign with the dotted dash for both n and c; Ridolfi writes d and l alike."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor for docs. 112, 113, 115 and 96; Desjardins (1859) prints the glossed doc. 114 only. Not re-searched by the project.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Contributed result (GitHub issue #589, Andrew Aymeloglu): AI agents matched the glossed word pairs of Ridolfi 107 and 110 to the key sheets of filza LXXII, transcribed the letters twice and read them; a second model reviewed; the contributor reviewed the result. The project checked and filed it.",
+  "tools": [
+   "the contributor's verify.py (read, not run)",
+   "aaymeloglu/own_decode.py (the project's decoder and count)"
+  ],
+  "models": [
+   "unknown"
+  ],
+  "first_date": "2026-11-14",
+  "last_date": "2026-11-14"
+ },
+ "solution": [
+  {
+   "date": "2026-11-13",
+   "kind": "key from source",
+   "what": "Andrew Aymeloglu (issue #589): the glossed word pairs of Ridolfi's letters MAP LXXIV 107 and 110 compared with the key sheets of filza LXXII; LXXII 183 reproduces them (44 of 44 letters on eight words, his figure; not held out).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "kind": "transcription",
+   "what": "The four letters transcribed twice from the 1272 px images by AI agents, the second pass blind and frozen before reconciling; alternatives recorded for every ambiguous sign (the contributor's record).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-13",
+   "kind": "reading",
+   "what": "The sheet applied to Ridolfi 112, 113, 115 and Alamanni 96; six signs for doubled consonants and non added from glosses and from the words they make. Words graded strict, forced, lenient, doubtful, unread: Ridolfi 104, 90, 85, 2, 2 of 283; Alamanni 37, 24, 19, 0, 11 of 91.",
+   "result": "partial",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "kind": "control",
+   "what": "The contributor's calibration: with the gloss of Ridolfi 107 c. 241v masked, the reader got 28 of 38 glossed words right (74%), 4 confidently wrong. His key-shuffle control: z = 18.5 (Ridolfi), 13.5 (Alamanni). Not repeated by the project.",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "control",
+   "what": "Brice Dudout (comment on issue #589; his report, no files sent): the published key.json applied unchanged to the glossed Ridolfi letter MAP LXXIV doc. 114 (865 signs, his own frozen transcription) against Desjardins's printed text: character agreement 0.774 against 0.397 for the best of 200 shuffled keys; his bar was 0.85, so the test failed by his own rule; 101 of 175 words exact.",
+   "result": "failed",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "verification",
+   "what": "Integration check: aaymeloglu/own_decode.py, written from key.json and the transcriptions, gives the key output of reading.txt for all 283 and 91 cipher words and the contributor's tier counts. The key sheet (image 79536) and Ridolfi 112 c. 256r (image 81807) fetched from the ASF server: SHA-256 as in images.tsv; the sheet's alphabet is as key.json gives it; line 4 of c. 256r agrees with the transcription (about 45 signs). Other leaves not compared. Read share by the README rule set to the strict tier (36.7% and 40.7%).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The contributor's own held-out test on Ridolfi's glossed letter MAP LXXIV doc. 114 (issue #589, comment of 14 Nov, 21:44 UTC; aaymeloglu/held-out-114/). Declared beforehand: key.json at commit 46dec7b unchanged, a transcription of the gloss-masked cipher lines by an agent without gloss, values or print (865 signs), reference Desjardins I pp. 585-586, character agreement with any listed value of a two-valued sign counting, bar 0.85. Result 0.838 against 0.379 for the best of 1,000 shuffled keys: under the bar, failed. First value only 0.775. The promised count of exact words was not made. After the result, not pre-registered: 0.844 with two block ends corrected; 0.886 against the contributor's own gloss reading (partly cipher-assisted). Order of events and blinding by the contributor's record (one commit).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The contributor, from the gloss of doc. 114 (no longer held out) and the key sheet enlarged: the sign ÷ split into n (dot or tick above) and c (dot below only); Ridolfi's d and l separated by the arm at the baseline; a sign for ll (barred d-shape) added; bb glossed four times; the person sign with raised c glossed Re five times, the other read [il Duca] by inference from two glosses. The four letters relabelled from one-pass shape sorts (agents with the labels, not the values) and re-read: strict tier 193 of 283 (68.2%) and 51 of 91 (56.0%), from 36.7% and 40.7%. Gabbrielli no. 25 reported to be this alphabet (supports nn and rr), no. 34 a different one.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Check of the contributor's held-out test and revision (AI agent): SHA-256 of transcription-frozen.tsv, score.py and key-46dec7b.json as in PREREGISTRATION.md, the key equal to key.json at his commit 46dec7b; score.py read and re-run: 0.8382, 0.7745, shuffles best 0.3790 mean 0.2859; an own scorer written from the protocol gives 0.8382 and 0.7745 (0.8855 against his gloss reading; best of 300 own shuffles 0.362); own_decode.py on the revised files gives the key output of reading.txt for all 283 and 91 cipher words and the revised tier counts. Not checked: the reference against a copy of Desjardins, and the transcription of doc. 114, the shape sorts and the gloss reading against the images (the ASF server reset the connection on the evening of 14 Nov).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "verification",
+   "what": "Audit section J: both reading files read as sentences and a reading review recorded for each entry (grade A for coherence; state stays read in part, read_share 0.367 and 0.407). The contributor's English of Alamanni's letter abridges the clear text, so the whole Italian letter was translated sentence for sentence with the same holes (alamanni_en.md). No image looked at in this pass.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "control",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Niccolini's bare passages, catalogue 2380 (MAP LXXIV docs 42, 49, 81, 90; 1492-93): blind transcription with neutral labels S01-S67 by an AI reader (Claude Fable) from ASF image crops, frozen 2026-11-19T01:03Z, decoded once with aaymeloglu/key.json unchanged; separate strict judge on word units: doc 42 16/26 = 61.5%, doc 49 0/5, doc 81 4/8 = 50.0%, doc 90 2/6 = 33.3%, all below the contributor's 65% line; shuffle 5,000 x2 seeds: doc 42 0/0, doc 81 0/1, doc 49 14/10, doc 90 158/139. No person has checked the transcriptions. Files niccolini/.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-11-20",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Gabbrielli, Chiavi delle cifre ... Dieci di Balia, vol. 1, key no. 25 (an. 1492, Alamannis (de) Petrus, filza 39; Ilardi reel 58, Yale Dataverse doi:10.60600/YU/XKVOWE) transcribed twice (second pass blind, sheet images only) and frozen as K_G25 (14 Nov 2026); tested by Brice Dudout with AI agents against the contemporary interlinear glosses of Niccolini's letters (MAP LXXIV), four pre-registered stages, blind transcriptions with neutral labels F01-F39: P02 (doc. 78 pos. 329-331), P03 (pos. 158-351) and P04 (doc. 97 pos. 443-444) not measurable (15, 86 and 0 signs under a complete gloss, floor 300); P05 (partial glosses, local alignment, 39 runs, 778 gloss letters) 0.4987 against 0.85, best of 200 key and 200 gloss controls 0.3201. K_G25 not validated; not applied to the bare passages of catalogue 2380. No person has checked the transcriptions. Files niccolini/gabbrielli25/.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling's AI agents applied key.json (sheet MAP LXXII 183) unchanged to the four cipher inserts of BNCF Ginori Conti 29.104 c. 5v (Alamanni, Rome, 24 Feb 1492; catalogue 2216), after a first pass with Dudout's normalized Gabbrielli no. 25 gave 'uirlinio' and 'aroni·ortuiha·enturoro·ortuis' and sheet LXXII 178 was set aside (its m-shaped sign is h, two minims o). Result: Virginio; [b]aroni [m]ortui habentur pro mortuis; vivi; insert A unread. The table was chosen after looking at the target, so not a held-out test (PR #1579).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "A third agent of the contributor transcribed the three readable inserts from the image before opening signs.tsv: agreement on the 8 signs of Virginio, the 4 of vivi and the run aroni ... mortuis, apart from one mark before pro. Review round 29 re-ran decode.py (same output) and compared inserts B and C with the BNCF image (879 px): sign counts and shapes agree. 5 read of 8 total cipher words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling's AI agents applied key.json (sheet MAP LXXII 183) to the eight mixed lines of MAP XVIII doc. 211 (the letter of lead 2312; XVII 211 is a different letter), choosing among listed values where a sign has two; a statistical substitution search on an earlier shape transcript had suggested the repeated name. Result: Virginio engaged for five years at 30,000 ducats a year plus salt and hearths (6,000); 60 read of 69 total cipher words (PR #1581).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "A third agent read lines 2 and 7 sign by sign blind: 56 of 56 and 37 of 38 signs agree (the second sign of line 7: ss or a null). Review round 29 re-ran replay.py (same output), looked at the leaf (filza XVIII image A0000485, foliated 242, 'f. 18' top left) and confirmed the clear words between the runs; noticed that the clear text names 'el Pontano', which points to a recipient at Naples rather than the French court of the inventory (not followed up).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key sheet MAP LXXII 183, filed in the same fonds, was matched to Ridolfi's glossed letters by the contributor and applied to four bare letters; the project re-ran the lookup with its own decoder.",
+  "contribution": [
+   "decipherment with ambiguous key",
+   "transcription"
+  ],
+  "class": "read in part",
+  "key": "partial",
+  "provenance": "contributed",
+  "fraction_read": 0.652,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "aaymeloglu/own_decode.py on the files of 14 Nov 2026 (commit 26378c7): cipher words with no ambiguous sign (the contributor's strict tier), 193 of 283 (Ridolfi) and 51 of 91 (Alamanni) = 244 of 374; as first filed 141 of 374 (37.7%); the rise comes from signs relabelled by shape (one-pass sorts, not blind). With the forced words 310 of 374 (82.9%); the contributor's widest figure, every word with a proposed reading, is 98.6% and 87.9%.",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "notes": "Reading and key work by Andrew Aymeloglu with AI agents; the project re-ran the lookup and the held-out score and compared two images of the first filing. The connected text is a proposal: about two thirds of the words are free of a choice between sign values after the shape sorts of 14 Nov 2026, and the contributor's held-out test on doc. 114 failed its bar (0.838 against 0.85). Added 9 Dec 2026 (review round 29): two further letters in the same sheet, applied by Andrew Beling's agents: Alamanni's inserts of 24 Feb 1492 (catalogue 2216; 5 read of 8 total cipher words) and MAP XVIII doc. 211 (lead 2312; 60 read of 69). fraction_read stays the Ridolfi and Alamanni 1494 figure; the two new texts carry their own read_share.",
+  "gaps": [
+   {
+    "item": "words that still rest on ambiguous signs (signs not sorted with confidence; others at 1272 px): 86 forced or lenient in Ridolfi, 29 in Alamanni",
+    "blocker": "not-attempted",
+    "detail": "the shape sorts of the n/c and d/l signs were one pass each by agents that had the labels; no blind second sort; Ridolfi's glossed letters 101-110 not used; doc. 114 is used up as a test (failed, 0.838 against 0.85)"
+   },
+   {
+    "item": "two unread groups and two doubtful words in Ridolfi 113; 9 unread and 2 doubtful words in Alamanni 96",
+    "blocker": "not-attempted",
+    "detail": "Gabbrielli no. 25 is this alphabet by the contributor's report and was not scored separately on doc. 96; nos. 13, 26, 30 not looked at"
+   },
+   {
+    "item": "name number 22 (sheet: S. di Pesaro; gloss in Ridolfi 107: S. Lodovico) and 15",
+    "blocker": "not-attempted",
+    "detail": "doc. 114 has neither; other letters in this key not searched for 22 and 15"
+   },
+   {
+    "item": "the second person sign of doc. 112, read [il Duca] by inference from two glosses in doc. 114",
+    "blocker": "not-attempted",
+    "detail": "the raised letter is not clear at 1272 px; Lodovico is not excluded"
+   },
+   {
+    "item": "the fitted signs rr, nn and cc: Gabbrielli's support by the contributor's report, no gloss",
+    "blocker": "not-attempted",
+    "detail": "Ridolfi 101-110 and Niccolini's glossed letters not searched"
+   },
+   {
+    "item": "the transcription of doc. 114, the shape sorts and the gloss reading not compared with the images by the project",
+    "blocker": "not-attempted",
+    "detail": "the ASF server reset the connection on the evening of 14 Nov 2026; it answered in the morning"
+   },
+   {
+    "item": "higher-resolution images",
+    "blocker": "needs-physical-access",
+    "detail": "the ASF server serves 1272 px at most"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "map74-112-115"
+    ],
+    "label": "Ridolfi to Piero de' Medici, Milan, 16, 21 and 30 October 1494",
+    "transcription": "aaymeloglu/ridolfi-transcription.tsv",
+    "decryption": "aaymeloglu/reading.txt",
+    "reading": "aaymeloglu/ridolfi-reading.md",
+    "translation": "aaymeloglu/ridolfi-reading.md",
+    "language": "it",
+    "reading_review": {
+     "grade": "B",
+     "by": "project (maintainer session for Daniel Bourdeau, at the integration of issue #589), not the author of the reading",
+     "date": "2026-11-14",
+     "note": "Read the three letters end to end as Italian against the English, sentence by sentence: the cipher passages join the clear text into coherent sentences in all three (the King met by the Duchess Bona at Pavia castle; the Pavia citizens and the milling duty; the King's two hours at night with Bona and Isabella's refusal to appear; opinion in Milan that Florence cannot resist; Faenza promised to the Lady of Forlì), and the English follows the Italian clause for clause. Grade B, not A: 193 of 283 cipher words (68.2%) are free of a choice between sign values, 32 were chosen by sense, and the held-out test on doc. 114 came out at 0.838 under its 0.85 bar, so the connected text is a proposal. Weak passages: doc. 112 'lo edicto(?) ha fatto di fare ricomperare il dazio della macine' (rough syntax, no subject), 'non ne li strignerebbe(?)' and 'le poste siano legate in modo che ... da farne poco caso' (letters sound, sense proposed); the second person sign read [il Duca] by inference; doc. 113 'dice li quello intenderete [?] [?] da lui a bocca' (two groups unread, the clause does not close). Letters supplied in brackets (Pav[i]a, pr[efa]ta, M[aes]tà, a[p]resentarsi) are marked. The doubtful phrases of doc. 113 marked (?) outside the italics are in the clear hand, not the cipher. The sentence score of docs/_check_reading.py (31% clean) runs over the whole file, English and notes included, and is not a measure of the Italian."
+    },
+    "state": "read in part",
+    "read_share": 0.682,
+    "summary": "Ridolfi reports from Milan as Charles VIII comes through Lombardy: the King received at Pavia castle by the Duchess Bona; the Pavia citizens' protest against the milling duty; on the day the death of Gian Galeazzo was announced, the King's night visit to Bona and Duchess Isabella's refusal to appear; opinion in Milan that Florence cannot resist the French. The key did not pass its pre-registered held-out test on doc. 114 (0.838 against a bar of 0.85), so the connected text is a proposal, not a validated reading.",
+    "note": "Reader's note (the project, 14 Nov 2026, revised the same evening), not a review grade: Read the Italian and the English of the three letters as sentences, and again the lines changed by the revision (alla camera, nel letto, della macine, non volle, cavallaro, nella città, alla corte, [il Duca]): they hold together and fit the dated events. 193 of 283 cipher words are now free of a choice between sign values, 32 were chosen by sense; the held-out test on doc. 114 came out at 0.838, under its 0.85 bar, so wrong words are to be expected. A connected proposal."
+   },
+   {
+    "doc": [
+     "map74-96"
+    ],
+    "label": "Alamanni to Piero de' Medici, Vigevano, 26 April 1494",
+    "transcription": "aaymeloglu/alamanni-transcription.tsv",
+    "decryption": "aaymeloglu/reading.txt",
+    "reading": "aaymeloglu/alamanni-reading.md",
+    "translation": "aaymeloglu/alamanni-reading.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "read_share": 0.56,
+    "summary": "Alamanni privately urges Piero de' Medici that the King of Naples's plan to turn Genoa is the one remedy, must not be delayed and must be entered only with enough preparation, that name 22 will never trust the King, and that Piero must tell no one; on the last leaf, Lodovico's three threats, the second unread.",
+    "note": "Reading review, 2026-11-14 (project (maintainer session for Daniel Bourdeau, at the integration of issue #589), not the author of the reading): decoded, not read; no grade. Read as Italian against the English, sentence by sentence. Of about seventeen clauses that carry cipher words, about half hold (voltare Genova; farlo a tempo; a manifesta vittoria; sotto mantello; si fidi mai del re; volessi la guerra per mettere la città in travaglio; di serrarci la via) and the rest break: '[22] [?] [?] [?] et consigli buono in bocha'; 'tu qui(?) tu havessi(?) a schoprire', whose sense runs against the 'sotto mantello' that follows; 'vedessi di ferla(?) netta(?)'; 'vuol tanta grandeza(?) sua' between two gaps; 'con l'armata [?] Genova'; and on c. 221v the three threats, where the verb of the list and the second threat are unread ('da poter [?] [?] [?]', 'assai tenuto [?] ce la calerà(?) [?]'). The clear hand around the cipher has open gaps in most sentences of cc. 220r-221r, so the cipher clauses cannot be closed from their context. The English is not a translation of the whole: c. 220r and the end of c. 221v are summarised in brackets, sentences are cut with [...], and words are supplied that the Italian does not carry ('[I do not hold]', 'the sense wants something like harm us'). 51 of 91 cipher words (56.0%) are free of a choice between sign values; 9 are unread, 2 doubtful, 17 chosen by sense. To become a reading: a collated clear text, the nine unread words, and a full English. Earlier reader's note: Read the Italian and the English as sentences: the cipher passages fit the clear text around them, with 9 of 91 cipher words unread, 2 doubtful (ce la calerà) and 17 chosen by sense; 51 words are free of a choice between sign values. 'sotto mantello' now comes from the ll sign."
+   },
+   {
+    "doc": [
+     "map74-112-115"
+    ],
+    "label": "Ridolfi to Piero de' Medici, Milan, 16, 21 and 30 October 1494",
+    "transcription": "aaymeloglu/ridolfi-transcription.tsv",
+    "decryption": "aaymeloglu/reading.txt",
+    "reading": "aaymeloglu/ridolfi-reading.md",
+    "translation": "aaymeloglu/ridolfi-reading.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.367,
+    "summary": "Ridolfi reports from Milan as Charles VIII comes through Lombardy: the King received at Pavia castle by the Duchess Bona; the Pavia citizens' protest against the milling duty; on the day the death of Gian Galeazzo was announced, the King's night visit to Bona and Duchess Isabella's refusal to appear; opinion in Milan that Florence cannot resist the French.",
+    "note": "Reader's note (the project, 14 Nov 2026): Read the Italian and the English of the three letters as sentences: they hold together and fit the dated events. But only 104 of 283 cipher words are free of a choice between sign values, 85 were chosen by sense, and the contributor's own blind calibration got 74% of glossed words right; A connected proposal with a small secure part.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (session of 14 Nov 2026)",
+     "date": "2026-11-14",
+     "note": "Read the Italian and the English of the three letters (aaymeloglu/ridolfi-reading.md) as sentences against the word list of reading.txt. Every sentence with cipher in it holds and translates; the holes are two unread groups in doc. 113 and a handful of words marked (?), most of them in the clear hand. The grade is for coherence only: 104 of 283 cipher words are free of a choice between sign values and 85 were chosen by sense, so the state is read in part (read_share 0.367), and the connected text is the contributor's proposal with a small secure part."
+    }
+   },
+   {
+    "doc": [
+     "map74-96"
+    ],
+    "label": "Alamanni to Piero de' Medici, Vigevano, 26 April 1494",
+    "transcription": "aaymeloglu/alamanni-transcription.tsv",
+    "decryption": "aaymeloglu/reading.txt",
+    "reading": "aaymeloglu/alamanni-reading.md",
+    "translation": [
+     "aaymeloglu/alamanni-reading.md",
+     "alamanni_en.md"
+    ],
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.407,
+    "summary": "Alamanni privately urges Piero de' Medici that the King of Naples's plan to turn Genoa is the one remedy, must not be delayed and must be entered only with enough preparation, that name 22 will never trust the King, and that Piero must tell no one; on the last leaf, Lodovico's three threats, the second unread.",
+    "note": "Reader's note (the project, 14 Nov 2026): Read the Italian and the English as sentences: the cipher passages fit the clear text around them, with 11 of 91 cipher words unread and 19 chosen by sense; 37 words are free of a choice between sign values.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (session of 14 Nov 2026)",
+     "date": "2026-11-14",
+     "note": "Read the Italian whole letter (aaymeloglu/alamanni-reading.md) as sentences and translated all of it (alamanni_en.md). The cipher passages are short runs inside clear sentences and fit them (voltare Genova; tutto questo male; volessi la guerra per mettere la citta in travaglio; di serrarci la via); the unread cipher is in three runs (11 of 91 words: after name 22 on c. 220v, and two of Lodovico's three threats on c. 221v), so most sentences hold. The clear hand has its own gaps, more than the cipher. The grade is for coherence only: 37 of 91 cipher words are free of a choice between sign values, state read in part (read_share 0.407)."
+    }
+   },
+   {
+    "doc": [
+     "bncf-gc29104-5v"
+    ],
+    "label": "Alamanni to Niccolò Michelozzi, Rome, 24 February 1492 (catalogue 2216)",
+    "transcription": "alamanni1492/signs.tsv",
+    "decryption": "alamanni1492/decoded.txt",
+    "reading": "alamanni1492/reading.md",
+    "translation": "alamanni1492/reading.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.625,
+    "summary": "Four cipher inserts in a Roman news letter of Lorenzo's last months: the name Virginio, and a Latin clause on the barons, 'the dead are counted as dead, and as for the living ...'; the first insert is unread.",
+    "reading_review": {
+     "grade": "B",
+     "by": "project (maintainer session for Daniel Bourdeau, review round 29), not the author of the reading",
+     "date": "2026-12-09",
+     "note": "Read the four inserts against the key output and the clear words around them: insert C joins 'Quanto a ... et quanto a' into one sentence ('[b]aroni [m]ortui habentur pro mortuis ... vivi'), Latin inside Italian, which is plausible for the chancery; insert B is the bare name Virginio. Grade B, not A: three of eight cipher words are holes (insert A unread, the first letters of [b]aroni and [m]ortui not the key's signs) and the clear letter around the inserts is not transcribed. 5 read of 8 total cipher words."
+    }
+   },
+   {
+    "doc": [
+     "map18-211"
+    ],
+    "label": "Letter attributed to Piero di Lorenzo de' Medici, MAP XVIII doc. 211 (lead 2312)",
+    "transcription": "piero2312/transcription.tsv",
+    "decryption": "piero2312/decoded.txt",
+    "reading": "piero2312/reading.md",
+    "translation": "piero2312/reading.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.87,
+    "summary": "The writer reports that Virginio has been engaged for five years at thirty thousand ducats a year, plus salt and hearth revenues he reckons at six thousand; a great expense, since Virginio could find no other employer in Italy and the King has nothing to fear from the pope.",
+    "reading_review": {
+     "grade": "B",
+     "by": "project (maintainer session for Daniel Bourdeau, review round 29), not the author of the reading",
+     "date": "2026-12-09",
+     "note": "Read the eight lines as Italian with the clear words between the runs (oltre, maxime perché, quando vi paressi destramente da sputarne una parola, tanto più perché, all seen on the leaf): lines 2-5 and 7 make connected sentences about Virginio's condotta (cinque anni, trenta mila ducati l'anno, sali et fuochi de' contadi, semila, non è apto a trovare luogo in Italia con altri, se 'l re del papa non ha da temere). Grade B: line 6 does not close (three holes), line 8 ends in an unread group, and the clear text before the cipher is summarised, not transcribed. 60 read of 69 total cipher words."
+    }
+   }
+  ],
+  "key_file": [
+   "aaymeloglu/key.json"
+  ],
+  "credits": [
+   {
+    "who": "aymeloglu",
+    "role": "solution",
+    "note": "key sheet MAP LXXII 183 matched to Ridolfi's glossed letters and applied to four bare letters; transcriptions, reading and translation (GitHub issue #589); own held-out test on doc. 114 (failed, 0.838 against 0.85) and the n/c, d/l and ll signs separated from its gloss (comment of 14 Nov 2026)",
+    "date": "2026-11-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/589",
+    "published": true
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the key sheet MAP LXXII 183 and the interlinear glosses of Ridolfi's letters LXXIV 107 and 110",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79536"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "applied the published key unchanged to the glossed Ridolfi letter LXXIV 114 against Desjardins's printed text (0.774 against 0.397; below his 0.85 bar); pointer to Gabbrielli's keys nos. 25 and 34 (comments on issue #589)",
+    "date": "2026-11-14"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue 2382 and 2381 pointed to the bare letters and to Ridolfi's glossed siblings",
+    "date": "2026-11-06"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "applied the key sheet MAP LXXII 183 (Aymeloglu's key.json, unchanged) to the cipher inserts of Alamanni's letter of 24 Feb 1492 (BNCF Ginori Conti 29.104 c. 5v, catalogue 2216; PR #1579) and to MAP XVIII doc. 211 (lead 2312; PR #1581), with AI agents (Claude Opus models)",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1581",
+    "published": true
+   }
+  ]
+ }
+}

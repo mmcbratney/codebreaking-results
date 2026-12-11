@@ -1,0 +1,11 @@
+Decipherments of early-modern cipher letters, 2026: evidence bundle (nine targets, Cyphersolver catalogue)
+
+ Working files for nine early-modern cipher targets read between 10 and 13 November 2026 by Malcolm McBratney (Brisbane, Australia), working with Claude (Anthropic), and contributed to the Cyphersolver catalogue (https://github.com/dbourdeau/cyphersolver), where the maintainer re-ran the keys with his own decoder and integrated them. 
+ Targets: muzio1550, rossi1537, augustoni1612, pagni444, klingenberg1675, bonde1676, bonde1677, zobel1629, quemnovit1627, petkum1665. For each target: frozen transcriptions, keys, decoders, decryptions, ledgers, readings, translations, blind second transcriptions, shuffled-key controls, and RFC 3161 (Sectigo) and OpenTimestamps tokens made at the time of each find (STAMPS.log). Figures of record are the catalogue figures; see README.md inside the archive. 
+ Readings and English translations were produced with an AI model (Claude) and have not been checked by native readers of the source languages. Riva/Starhemberg and Ridolfi 1646 are not included; Ridolfi 1646 was first published by Brice Dudout (Cyphersolver PR #403). Version 2 holds the same files as version 1, repacked as .tar.gz. 
+
+KEYWORDS: 
+NOTES: 
+
+FILES:
+decipherments-2026-evidence-bundle.tar.gz 1412273

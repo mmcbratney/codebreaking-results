@@ -1,0 +1,642 @@
+{
+ "muzio1550": {
+  "prs": [
+   {
+    "pr": 445,
+    "date": "2026-11-12",
+    "how": "merged on GitHub",
+    "title": "muzio1550: Girolamo Muzio to Ferrante Gonzaga, Rome, 11 Jan 1550 (catalogue 1564, one letter of the five), with full texts"
+   }
+  ],
+  "issues": [
+   405
+  ]
+ },
+ "rossi1537": {
+  "prs": [
+   {
+    "pr": 451,
+    "date": "2026-11-12",
+    "how": "merged on GitHub",
+    "title": "rossi1537: Pier Maria Rossi di San Secondo to Ferrante Gonzaga, 4 and 8 Nov 1537 (catalogue 1564, the Rossi letters), with full texts"
+   }
+  ],
+  "issues": [
+   428
+  ]
+ },
+ "augustoni1612": {
+  "prs": [
+   {
+    "pr": 452,
+    "date": "2026-11-12",
+    "how": "merged on GitHub",
+    "title": "augustoni1612: Augustoni, 9 Oct 1612 (catalogue 1569), with full texts; our 94.0% corrected to 91.5%"
+   }
+  ],
+  "issues": [
+   427
+  ]
+ },
+ "pagni444": {
+  "prs": [
+   {
+    "pr": 454,
+    "date": "2026-11-12",
+    "how": "merged on GitHub",
+    "title": "pagni444: anonymous to Cristiano Pagni, MdP 444 c. 315 (catalogue 2348), with full texts; read in part, 1,369 of 1,514"
+   }
+  ],
+  "issues": [
+   426
+  ]
+ },
+ "klingenberg1675": {
+  "prs": [
+   {
+    "pr": 455,
+    "date": "2026-11-12",
+    "how": "merged on GitHub",
+    "title": "klingenberg1675: Biermann to Klingenberg 1675, the Klingenberg cipher of the Biermann copybook (catalogue 465), with full texts; read in part"
+   },
+   {
+    "pr": 490,
+    "date": "2026-11-12",
+    "how": "merged on GitHub",
+    "title": "klingenberg1675: 22 further passages (units 260195, 260196), blind second readings, corrected #/H pass on the July drafts (Refs #424)"
+   },
+   {
+    "pr": 496,
+    "date": "2026-11-13",
+    "how": "merged on GitHub",
+    "title": "Klingenberg 1675: German readings and English translations of the 22 further passages (follow-up to #490)"
+   },
+   {
+    "pr": 687,
+    "date": "2026-11-16",
+    "how": "merged on GitHub",
+    "title": "klingenberg1675: blind sibling decode of the parked letter 134R-136L, 88.5% strict, shuffle 0/5,000; 253R-254L failed"
+   },
+   {
+    "pr": 695,
+    "date": "2026-11-16",
+    "how": "merged on GitHub",
+    "title": "klingenberg1675: blind sibling decode of 260195 41R-43R, the opening of the 260195-44 draft (95.0% strict, shuffle 0/5,000); decoded, not read"
+   },
+   {
+    "pr": 931,
+    "date": "2026-11-24",
+    "how": "merged on GitHub",
+    "title": "klingenberg1675: blind sibling decode of the parked P.S. on 260195 72L-72R (88.89% strict, shuffle 0/5,000; decoded, not read)"
+   }
+  ],
+  "issues": [
+   424
+  ]
+ },
+ "starhemberg1721": {
+  "prs": [
+   {
+    "pr": 463,
+    "date": "2026-11-12",
+    "how": "merged on GitHub",
+    "title": "starhemberg1721: Starhemberg to Giuseppe Riva 1720-1721, three letters in a letter-number cipher (lead 1568), with full texts; read in part"
+   },
+   {
+    "pr": 1222,
+    "date": "2026-12-03",
+    "how": "integrated by maintainer commit",
+    "title": "starhemberg1721: glosses transcribed, counts in words, declared second pass (21 Dec read; 31 May read if rules accepted)"
+   }
+  ],
+  "issues": [
+   425,
+   432
+  ]
+ },
+ "riva1722": {
+  "prs": [
+   {
+    "pr": 475,
+    "date": "2026-11-12",
+    "how": "merged on GitHub",
+    "title": "riva1722: the Riva table, nine cipher letters to Giuseppe Riva 1721-1727 (lead 1568), with full texts; read in part"
+   }
+  ],
+  "issues": [
+   429,
+   430,
+   433
+  ]
+ },
+ "quemnovit1627": {
+  "prs": [
+   {
+    "pr": 483,
+    "date": "2026-11-12",
+    "how": "merged on GitHub",
+    "title": "quemnovit1627: 'Quem novit' cipher letter to Christian IV, 20 July [1627/28]: code broken, read in part (#450)"
+   },
+   {
+    "pr": 588,
+    "date": "2026-11-14",
+    "how": "merged on GitHub",
+    "title": "quemnovit1627: correct sibling check and code 118 gloss (credit M. V. Prizmic, #450)"
+   }
+  ],
+  "issues": [
+   450
+  ]
+ },
+ "petkum1665": {
+  "prs": [
+   {
+    "pr": 484,
+    "date": "2026-11-12",
+    "how": "merged on GitHub",
+    "title": "targets/petkum1665: Petkum 1665-66 and Paulmyer 1664, the files for issues #443 and #444"
+   },
+   {
+    "pr": 500,
+    "date": "2026-11-13",
+    "how": "merged on GitHub",
+    "title": "petkum1665: key v5 from Sehested's glosses, the twelve bare letters per letter, blind second readings (#443, #444)"
+   },
+   {
+    "pr": 689,
+    "date": "2026-11-18",
+    "how": "merged on GitHub",
+    "title": "petkum1665: four bare Paulmyer passages decoded blind (three decoded, not read; 31 Mar 1665 failed)"
+   },
+   {
+    "pr": 699,
+    "date": "2026-11-26",
+    "how": "integrated by maintainer commit",
+    "title": "petkum1665: key v7 on #646's key v6: five values and 164 = amitie from Sehested's glosses; 248/181 'bruit' dispute left doubtful"
+   },
+   {
+    "pr": 1297,
+    "date": "2026-12-05",
+    "how": "integrated by maintainer commit",
+    "title": "petkum1665: Paulmyer bare passages, near-miss pass of 5 Dec 2026 (#1023): 5 of 7 at the 65% line, none read"
+   }
+  ],
+  "issues": [
+   443,
+   444
+  ]
+ },
+ "bonde1676": {
+  "prs": [
+   {
+    "pr": 485,
+    "date": "2026-11-12",
+    "how": "merged on GitHub",
+    "title": "bonde1677: Carl Bonde to Charles XI, Paris 24 Nov/4 Dec 1677, cipher of image 489R (catalogue 2317); read in part, 24 of 30 units"
+   },
+   {
+    "pr": 486,
+    "date": "2026-11-12",
+    "how": "merged on GitHub",
+    "title": "bonde1676: Bonde and Lillieroot's ciphered memorial to Louis XIV, 6/16 Oct 1676 (catalogue 2317); read in part, 546 of 764 units"
+   },
+   {
+    "pr": 525,
+    "date": "2026-11-13",
+    "how": "merged on GitHub",
+    "title": "bonde1676: add key states v4-v10 and ten despatches read with them (1676-1678), each labelled; one not first, the rest under our line"
+   },
+   {
+    "pr": 1719,
+    "date": "",
+    "how": "closed; content on main, landing date not found by commit search",
+    "title": "bonde1676: correct priority wording; contemporary decipherment found in RA Fredskongresser vol 31 (follow-up to #453)"
+   },
+   {
+    "pr": 1779,
+    "date": "",
+    "how": "closed; content on main, landing date not found by commit search",
+    "title": "bonde1676: add a001 (Bonde to B. Oxenstierna, 28 Jul/7 Aug 1676); prior-art RISK on content (Wimarson II)"
+   },
+   {
+    "pr": 1797,
+    "date": "2026-12-11",
+    "how": "merged on GitHub",
+    "title": "bonde1676 a001: clear-text transcription round the cipher (follow-up to #1779)"
+   }
+  ],
+  "issues": [
+   453,
+   476
+  ]
+ },
+ "zobel1629": {
+  "prs": [],
+  "issues": [
+   456
+  ]
+ },
+ "gerlach1252": {
+  "prs": [
+   {
+    "pr": 686,
+    "date": "2026-11-16",
+    "how": "merged on GitHub",
+    "title": "gerlach1252: pp.124-137 blind sibling decode with Kohn's key, 92.9% strict, shuffle 0/5,000; decoded, not read"
+   },
+   {
+    "pr": 930,
+    "date": "2026-11-24",
+    "how": "merged on GitHub",
+    "title": "gerlach1252: blind pass of pp.141-160 in three batches with key_v2 (99.2%, 97.5%, 98.95% strict; shuffle 0/5,000), decoded, not read"
+   },
+   {
+    "pr": 1047,
+    "date": "2026-12-02",
+    "how": "integrated by maintainer commit",
+    "title": "gerlach1252: blind pass of pp.20-123 and 161-178 with key_v2 (batches D-O)"
+   },
+   {
+    "pr": 1224,
+    "date": "2026-12-03",
+    "how": "integrated by maintainer commit",
+    "title": "gerlach1252: key v3.1 tested on fresh pages; batch L (pp.110-119) second pass 919/955 = 96.2% (declared)"
+   },
+   {
+    "pr": 1226,
+    "date": "2026-12-03",
+    "how": "integrated by maintainer commit",
+    "title": "gerlach1252: second pass of batch O (pp.171-178), 800/832 = 96.15%, held at read in part pending a blind recheck of the k call; batch K second pass 843/911 = 92.54% (a fail) (4 Dec 2026)"
+   },
+   {
+    "pr": 1246,
+    "date": "2026-12-04",
+    "how": "integrated by maintainer commit",
+    "title": "gerlach1252: blind k recheck of batch O CONFIRMED (801/832), batch K second pass, crops out of the tree (follow-up to #1239)"
+   },
+   {
+    "pr": 1278,
+    "date": "2026-12-04",
+    "how": "integrated by maintainer commit",
+    "title": "gerlach1252: second passes of batches D-J, M, N and pp.124-160 (P1-P5): 11 pass, G, I, J fail, N provisional; strict rule in D and H"
+   },
+   {
+    "pr": 1282,
+    "date": "2026-12-05",
+    "how": "integrated by maintainer commit",
+    "title": "gerlach1252: blind shape recheck (SIGNCHECK) confirms y q p s, not z k x u; image passes 3-4; N filed as a fail (follow-up to #1278)"
+   },
+   {
+    "pr": 1326,
+    "date": "2026-12-06",
+    "how": "integrated by maintainer commit",
+    "title": "gerlach1252: JointK result and SIGNCHECK files for re-measuring (follow-up to #1282)"
+   }
+  ],
+  "issues": [
+   439
+  ]
+ },
+ "pentz1636": {
+  "prs": [
+   {
+    "pr": 522,
+    "date": "2026-11-13",
+    "how": "merged on GitHub",
+    "title": "pentz1636: Christian Pentz to Christian IV, Vienna 1636 (catalogue 2543) and Gl\u00fcckstadt c.1629-30; key found from the ciphertext; Vienna read in part (51.52%), Gl\u00fcckstadt decoded (36.76%), both below our 65% line"
+   },
+   {
+    "pr": 558,
+    "date": "2026-11-14",
+    "how": "merged on GitHub",
+    "title": "Corrections: magdeburg1647 f.7 is f.6v; pentz1636 28 = o withdrawn"
+   },
+   {
+    "pr": 974,
+    "date": "2026-11-26",
+    "how": "integrated by maintainer commit",
+    "title": "pentz1636: add the chancery key sheet (Rigsarkivet unit 260610, image 150) as a source"
+   },
+   {
+    "pr": 1179,
+    "date": "2026-12-03",
+    "how": "merged on GitHub",
+    "title": "pentz1636: files of the b193 second Gl\u00fcckstadt reading and the verso"
+   }
+  ],
+  "issues": []
+ },
+ "heespen1676": {
+  "prs": [
+   {
+    "pr": 523,
+    "date": "2026-11-13",
+    "how": "merged on GitHub",
+    "title": "heespen1676: the Heespen/Baudissin code, Danish commissioners at Bremen 1675-76 (Rigsarkivet unit 262098); key from glosses, bare passage 15.0%, below our line"
+   }
+  ],
+  "issues": []
+ },
+ "magdeburg1647": {
+  "prs": [
+   {
+    "pr": 524,
+    "date": "2026-11-13",
+    "how": "merged on GitHub",
+    "title": "magdeburg1647: Magdeburg envoys at Osnabr\u00fcck 1646-47 (LASA A 1 Nr. 530, catalogue 1639); key recovered from the ciphertext; slips read in part, all below our 65% line"
+   },
+   {
+    "pr": 558,
+    "date": "2026-11-14",
+    "how": "merged on GitHub",
+    "title": "Corrections: magdeburg1647 f.7 is f.6v; pentz1636 28 = o withdrawn"
+   },
+   {
+    "pr": 688,
+    "date": "2026-11-16",
+    "how": "merged on GitHub",
+    "title": "magdeburg1647: blind decodes of No. 29 and frames 186, 203, 281 (decoded, not read; frame 252 failed), crediting Beling's hold"
+   },
+   {
+    "pr": 1223,
+    "date": "2026-12-03",
+    "how": "integrated by maintainer commit",
+    "title": "magdeburg1647: declared second pass on f.5 and f.6v, both reach the read bar (name signs from the full Catalogus)"
+   },
+   {
+    "pr": 1240,
+    "date": "2026-12-04",
+    "how": "integrated by maintainer commit",
+    "title": "magdeburg1647: person's check of the two insertion-mark glyphs (frames 8 and 11), for re-grading f.5 and f.6v"
+   }
+  ],
+  "issues": []
+ },
+ "ormond1678": {
+  "prs": [
+   {
+    "pr": 526,
+    "date": "2026-11-13",
+    "how": "merged on GitHub",
+    "title": "ormond1678: key identified (Tomokiyo's Ormond-Longford Cipher 1, shifted by +7); read in part 15/20"
+   }
+  ],
+  "issues": []
+ },
+ "gonzaga1549/mcbratney_27may1549": {
+  "prs": [
+   {
+    "pr": 684,
+    "date": "2026-11-16",
+    "how": "merged on GitHub",
+    "title": "gonzaga1549: 27 May 1549 letter, c.31r decoded not read (64.1% units), with notes on the sign table"
+   }
+  ],
+  "issues": []
+ },
+ "corsi1513": {
+  "prs": [
+   {
+    "pr": 685,
+    "date": "2026-11-16",
+    "how": "merged on GitHub",
+    "title": "corsi1513: Giovanni Corsi to Lorenzo de' Medici, 27 Oct and 16 Nov 1513 (catalogue 2391): key from the doc 627 decipherment, both letters decoded, not read"
+   },
+   {
+    "pr": 698,
+    "date": "2026-11-16",
+    "how": "merged on GitHub",
+    "title": "corsi1513: document doc 627 (c. 635r), the source of the key, as asked in the review of #685"
+   },
+   {
+    "pr": 1186,
+    "date": "2026-12-03",
+    "how": "integrated by maintainer commit",
+    "title": "Catalogue 2391 (Corsi): proposed tidy of the fields that still disagree with 622 being a copy of 623"
+   }
+  ],
+  "issues": []
+ },
+ "renard1549/vienna": {
+  "prs": [
+   {
+    "pr": 707,
+    "date": "2026-11-16",
+    "how": "merged on GitHub",
+    "title": "renard1549: the Vienna original (HHStA, fol. 13-14) with its contemporary decipherment, checked against Ivan Sourvillo's reading of the Modena copy"
+   },
+   {
+    "pr": 740,
+    "date": "2026-11-17",
+    "how": "merged on GitHub",
+    "title": "renard1549/vienna: follow-up to #707: no person has checked the transcriptions; one count of differences; PP1 on structure only"
+   }
+  ],
+  "issues": []
+ },
+ "milan1494/niccolini": {
+  "prs": [
+   {
+    "pr": 797,
+    "date": "2026-11-19",
+    "how": "merged on GitHub",
+    "title": "milan1494: Niccolini's bare passages (catalogue 2380) as siblings, decoded blind with the 1494 key: attempted, not read"
+   }
+  ],
+  "issues": []
+ },
+ "ercole1547": {
+  "prs": [
+   {
+    "pr": 933,
+    "date": "2026-11-28",
+    "how": "merged on GitHub",
+    "title": "ercole1547: Ercole II d'Este to his secretary Claudio Ariosti, Ferrara, 8 Jan 1547 (Estense, Campori, c. 16v), key recovered from ciphertext-only, read in part (catalogue 2160)"
+   }
+  ],
+  "issues": []
+ },
+ "ostermann1737": {
+  "prs": [
+   {
+    "pr": 935,
+    "date": "2026-11-24",
+    "how": "merged on GitHub",
+    "title": "ostermann1737: Ostermann in the Empress's name to I. P. Kalushkin, resident in Persia, 17 April 1737 (GAAO Astrakhan f. 394 op. 1 dop. d. 11 l. 21), key recovered from ciphertext-only, read in part (catalogue 1247)"
+   },
+   {
+    "pr": 1013,
+    "date": "2026-11-27",
+    "how": "merged on GitHub",
+    "title": "ostermann1737: credit Prizmic's earlier independent solution (Zenodo,\u2026"
+   },
+   {
+    "pr": 1221,
+    "date": "2026-12-03",
+    "how": "integrated by maintainer commit",
+    "title": "ostermann1737: declared second pass on the archive PNG, 148 of 152 words"
+   }
+  ],
+  "issues": []
+ },
+ "rosenkrantz1629": {
+  "prs": [
+   {
+    "pr": 956,
+    "date": "2026-11-25",
+    "how": "merged on GitHub",
+    "title": "rosenkrantz1629: Palle Rosenkrantz to the Statholder Frands Rantzau, London, 2 and 15 February 1629 (Rigsarkivet TKUA England A II 13, unit 261258), code A key recovered from ciphertext-only, read in part (new target)"
+   }
+  ],
+  "issues": []
+ },
+ "baselanv9": {
+  "prs": [
+   {
+    "pr": 957,
+    "date": "2026-11-28",
+    "how": "merged on GitHub",
+    "title": "baselanv9 (new): Clavicula Salomonis and Septem sigilla planetarum in a secret alphabet, Basel UB, UBH AN V 9 (17th century): key recovered from the volume's own clear copy (adjacent plaintext), three held-out passages decoded, not read"
+   }
+  ],
+  "issues": []
+ },
+ "vocbatavia": {
+  "prs": [
+   {
+    "pr": 996,
+    "date": "",
+    "how": "closed; content on main, landing date not found by commit search",
+    "title": "vocbatavia: VOC number cipher 1623-1643, key recovered from adjacent plaintext (1634 glosses), two blind tests (1640 81.8%, 1643 68.6%)"
+   }
+  ],
+  "issues": []
+ },
+ "fenian1885letter2": {
+  "prs": [
+   {
+    "pr": 997,
+    "date": "",
+    "how": "closed; content on main, landing date not found by commit search",
+    "title": "Fenian letter No. II, London 24 June 1885 (JSTOR community.38709311): number code, key recovered"
+   }
+  ],
+  "issues": []
+ },
+ "zablocki1780": {
+  "prs": [
+   {
+    "pr": 1216,
+    "date": "2026-12-03",
+    "how": "integrated by maintainer commit",
+    "title": "zablocki1780: hold, in progress (catalogue 422-427), no key filed yet"
+   },
+   {
+    "pr": 1237,
+    "date": "2026-12-03",
+    "how": "integrated by maintainer commit",
+    "title": "zablocki1780: key of Zab\u0142ocki's later Berlin code recovered from the Warsaw clear copies, eleven held-out tests, 37 despatches of 1792 decrypted (in progress; catalogue 425-427)"
+   },
+   {
+    "pr": 1242,
+    "date": "2026-12-04",
+    "how": "integrated by maintainer commit",
+    "title": "zablocki1780: key v8 and held-out test H2, review marks on every reading change (follow-up to #1239)"
+   },
+   {
+    "pr": 1280,
+    "date": "2026-12-04",
+    "how": "integrated by maintainer commit",
+    "title": "zablocki1780: key v8 held-out test H3 (12 of 13 VALIDATED, No 334 SPLIT) and the 1792 read-bar test with key v8"
+   },
+   {
+    "pr": 1284,
+    "date": "2026-12-05",
+    "how": "integrated by maintainer commit",
+    "title": "zablocki1780: 1792 despatches reconciled and counted by the sure-word rule; all 39 proposed read in part (Z1792)"
+   },
+   {
+    "pr": 1318,
+    "date": "2026-12-05",
+    "how": "integrated by maintainer commit",
+    "title": "zablocki1780: 1792 near-miss pass of 6 Dec 2026 (blind multi-reader; decoys show the share overstates understanding)"
+   }
+  ],
+  "issues": []
+ },
+ "ogrodzki1774": {
+  "prs": [
+   {
+    "pr": 1227,
+    "date": "2026-12-03",
+    "how": "integrated by maintainer commit",
+    "title": "ogrodzki1774: catalogue 434 correction; Ogrodzki's 1774 cipher letters (AGAD ZbPop 84) deciphered with the Spa key of 12 Aug 1774 (ZbPop 454), partial"
+   },
+   {
+    "pr": 1244,
+    "date": "2026-12-04",
+    "how": "integrated by maintainer commit",
+    "title": "ogrodzki1774: fraction_read was key coverage, per-page judge figures, frozen paths, Transcription doubts (follow-up to #1239)"
+   },
+   {
+    "pr": 1298,
+    "date": "2026-12-05",
+    "how": "integrated by maintainer commit",
+    "title": "ogrodzki1774: near-miss pass record (5 Dec 2026), four pages 86.8\u201394.9 %, none at 95 %"
+   },
+   {
+    "pr": 1325,
+    "date": "2026-12-06",
+    "how": "integrated by maintainer commit",
+    "title": "ogrodzki1774: page B fresh full pass, READ 337/352 (6 Dec 2026)"
+   }
+  ],
+  "issues": []
+ },
+ "oginski1772": {
+  "prs": [
+   {
+    "pr": 1228,
+    "date": "",
+    "how": "closed; content on main, landing date not found by commit search",
+    "title": "oginski1772 (new): Ogi\u0144ski's cipher despatches from Vienna, 1772-74 (AGAD ZbPop 317), cabinet key card matched; 1 of 8 held-out letters passes (No 17, 72.9%)"
+   },
+   {
+    "pr": 1245,
+    "date": "2026-12-04",
+    "how": "integrated by maintainer commit",
+    "title": "oginski1772: 1 of 8 held-out letters passes, fraction_read was one letter's judge share, parts extent none (follow-up to #1239)"
+   },
+   {
+    "pr": 1294,
+    "date": "2026-12-05",
+    "how": "integrated by maintainer commit",
+    "title": "oginski1772: French p.l.r. series, key recovered from the ciphertext; 1 of 4 held-out blocks passes (s70R 93.3%, J rank 1/1)"
+   },
+   {
+    "pr": 1295,
+    "date": "2026-12-05",
+    "how": "integrated by maintainer commit",
+    "title": "oginski1772: s70R reading and English translation (follow-up to #1294; written after the H1 test, no test weight)"
+   }
+  ],
+  "issues": []
+ },
+ "jablonowski1791": {
+  "prs": [
+   {
+    "pr": 1238,
+    "date": "2026-12-03",
+    "how": "integrated by maintainer commit",
+    "title": "jablonowski1791 (catalogue 430): key recovered from the Warsaw decipherments of the time; blind pairs No 5 72.5%, No 7 68.5%, No 8 68.4%, No 9 63.9% (under 65%), No 10 70.3%; pooled 69.8%"
+   },
+   {
+    "pr": 1243,
+    "date": "2026-12-04",
+    "how": "integrated by maintainer commit",
+    "title": "jablonowski1791: per-pair blind figures (No 9 under the 65 line), frozen paths, Transcription doubts (follow-up to #1239)"
+   }
+  ],
+  "issues": []
+ }
+}

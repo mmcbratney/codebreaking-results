@@ -1,0 +1,50 @@
+# Maths: OEIS submissions
+
+Last built 11 Dec 2026 (Brisbane). AI-assisted work; no person checked each value by hand.
+
+## Bottom line
+
+- New terms, checked bounds and one proof for 12 OEIS sequences, plus a cross-reference on A027697, are deposited on Zenodo: [10.5281/zenodo.25073723](https://doi.org/10.5281/zenodo.25073723) [sourced: M1 (package contents); M2 (DOI)].
+- 1 of the 13 edits is proposed at the OEIS (A375007). 12 are not filed [sourced: M3]. Count: 1 + 12 = 13 [derived].
+- The A402593 edit was refused by the OEIS edit page ("You have too many active edits pending") while A375007 was waiting. The others wait their turn [sourced: M3].
+- Highlight: a proof that A394694(n) = ceil(d(n-1)/2) + [n-1 pronic] for n >= 2. It settles the first conjecture in A394694 and gives A402593 a(48)-a(72) [sourced: M1].
+
+## The 13 edits
+
+"Status" is the OEIS state on 11 Dec 2026 [sourced: M3]. "Proposed" means an edit is waiting for the OEIS editors. "Not filed" means it has not been entered.
+
+| Sequence | What we offer | Status |
+|---|---|---|
+| [A375007](https://oeis.org/A375007) | Comment: a reduction argument, and a new row of the b(z) table: 10^9, 2637 [sourced: M4]. The argument was not proof-checked again on 11 Dec [sourced: M4] | proposed (revision #10, with an editor note giving the Zenodo DOI) [sourced: M3] |
+| [A402593](https://oeis.org/A402593) | New terms a(48)-a(72), b-file for n = 1..72, and the proof above [sourced: M1, M4] | not filed (edit page refused: too many pending edits) [sourced: M3] |
+| [A365339](https://oeis.org/A365339) | Comment: a(n) = pi(n) + 64 checked for every n from 31957 to 2*10^8 by two independent programs [sourced: M1, M4] | not filed [sourced: M3] |
+| [A367910](https://oeis.org/A367910) | New terms (DATA extended) [sourced: M4] | not filed [sourced: M3] |
+| [A368184](https://oeis.org/A368184) | New terms (DATA extended) [sourced: M4] | not filed [sourced: M3] |
+| [A373669](https://oeis.org/A373669) | New terms (DATA extended) [sourced: M4] | not filed [sourced: M3] |
+| [A401273](https://oeis.org/A401273) | New terms (DATA extended) [sourced: M4] | not filed [sourced: M3] |
+| [A398118](https://oeis.org/A398118) | New terms (DATA extended) [sourced: M4] | not filed [sourced: M3] |
+| [A400127](https://oeis.org/A400127) | One term appended [sourced: M4] | not filed [sourced: M3] |
+| [A395914](https://oeis.org/A395914) | Three terms appended [sourced: M4] | not filed [sourced: M3] |
+| [A372430](https://oeis.org/A372430) | Comment only; DATA unchanged [sourced: M4] | not filed [sourced: M3] |
+| [A352322](https://oeis.org/A352322) | Comment only; DATA unchanged [sourced: M4] | not filed [sourced: M3] |
+| [A027697](https://oeis.org/A027697) | Optional pointer to A130911; not a new result (our check to 2*10^10 is far below the 10^19 already reached there) [sourced: M4] | not filed [sourced: M3] |
+
+How many new terms each DATA extension adds was not counted for this page.
+
+## How the numbers were checked
+
+- Each result was computed by two independent programs (C and Python) written with an AI assistant (Claude) [sourced: M1, M4].
+- No person checked each value by hand [sourced: M1].
+
+## Sources
+
+- M1: Zenodo package README, /home/claude/zen_oeis/README.md (stamp zen_oeis/stamps, Sectigo 10 Dec 2026 22:57:25 GMT). Copy: sources/oeis/zen_oeis_README.md.
+- M2: /home/claude/redteam_list/Hunts Not Done Worth Doing v1.0 11Dec2026.md, line 41 (stamp redteam_list/stamps, Sectigo 11 Dec 2026 02:30:06 GMT). Live: https://doi.org/10.5281/zenodo.25073723
+- M3: /home/claude/aimB/oeis_submit_v1_0/FILED_LOG_v1_0.tsv (written after that folder's stamp, so first stamped with this folder). Copy: sources/oeis/FILED_LOG_v1_0.tsv.
+- M4: paste files /home/claude/aimB/oeis_submit_v1_0/A*.md (stamp aimB/oeis_submit_v1_0/stamps, Sectigo 10 Dec 2026 22:33:04 GMT).
+
+## Round 3 (11 Dec 2026), added after this page was first built
+- 21 new terms in 6 sequences: A402203 a(29)-a(30); A402204 a(28)-a(29); A403325 a(16); A403328 a(16)-a(21); A398794 a(30)-a(33); A403329 a(16)-a(21). 2+2+1+6+4+6 = 21. Each value from two independent programs. Not filed [measured].
+- Proofs of 5 conjectures (A397588, A394407, A394815, A394399, A394757), each brute-forced and read line by line by an isolated AI checker: 5 of 5 OK [measured]. Not filed. An AI check is not a referee's check.
+- A365339: conjecture checked for every n from 31,957 to 2,000,000,000 by two C programs, 0 mismatches [measured]. A check to a bound is not a proof.
+- Deposited: [10.5281/zenodo.25084620](https://doi.org/10.5281/zenodo.25084620) (Zenodo v2 of the OEIS record) [sourced].

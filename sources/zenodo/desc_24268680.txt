@@ -1,0 +1,21 @@
+Decipherments 2026: evidence bundle for AI-assisted readings of historical cipher letters
+
+ I am an amateur, not a cryptologist or palaeographer. This bundle records what I did with AI agents (chiefly Claude, by Anthropic) on historical cipher letters in November 2026, and how the results stood when they were checked. 
+  Version 8 (16 Nov 2026)  adds decipherments-2026-bundle-v8-16Nov-corsi633.tar.xz (md5 712dba3c3b43d079cceca6af6d1e2acd): Corsi doc 633 (ASF MAP CXXXVII c. 641r), added to PR #685 in commit c21cddf6d. Blind transcription, one decode with the frozen key, strict judge 457/616 = 74.2%, shuffle control 0 of 5,000 at both seeds; the repository reading check gives 1 of 13 sentences clean, so it is "decoded, not read". No images. Files of earlier versions are carried over. 
+  Version 7 (16 Nov 2026)  adds decipherments-2026-bundle-v7-16Nov-siblings.tar.xz (md5 50c36dec722c9f7d0175aa6e2d1d7f6a): the files of the five pull requests to dbourdeau/cyphersolver opened on 16 Nov 2026 (#685 Corsi 1513, #686 Gerlach pp.124-137, #687 Klingenberg 134R-136L, #688 Magdeburg No. 29 and frames 186/203/281 crediting Andrew Beling's hold, #689 Paulmyer), plus the frozen blind transcriptions, one-shot decodes and strict-judge files behind them, including the runs that failed the 65% line and were not filed (Seville letters 2-5, Klingenberg 253R, Magdeburg frame 252, Paulmyer 31 Mar 1665). All filed items are "decoded, not read". Images are not included. MANIFEST.sha256 lists all 517 files. Files of earlier versions are carried over. 
+ Files in version 6: (1) decipherments-2026-bundle-v6-part1-targets.tar.xz holds 19 target folders and MANIFEST.sha256 listing every file of v6 (part 1 and part 2); (2) decipherments-2026-bundle-v6-part2-unfiled_10Nov2026.tar.gz holds unfiled_10Nov2026/; the v5 files (the earlier archive and the PDF list) are carried over unchanged. 
+ The 19 target folders are contributions to the Cyphersolver project run by Daniel Bourdeau (https://github.com/dbourdeau/cyphersolver). Each was merged there after he checked it under that project's rules: frozen transcriptions and keys, strict per-letter counts, and a 95% bar before anything is called "read". Most results are partial readings. The status line and read figure for each target are quoted in README.md from his integration notes. His notes are included for context. Other contributors' files are left out, and where a reading or prior work by others exists, the README says so. 
+ Version 6 adds nine targets merged since the earlier archive: gerlach1252, heespen1676, magdeburg1647, ormond1678, pentz1636, riva1722, starhemberg1721, ridolfi1646 (an independent verification of Brice Dudout's reading, first published by him in PR #403; my own 11 Nov 2026 key, report and plaintext are in ridolfi1646/ours_11Nov2026/) and vetesi1705 (a DECODE correction, not a reading). It also brings bonde1676 up to date with key states v4 to v10. 
+ The folder unfiled_10Nov2026/ holds my working files of 10 Nov 2026 for eight further catalogue items (2368, 2192, 2395, 2382, 2380/2381, 2391, 1988, 2188). They are lodged as a dated record only: not yet re-checked under the current rules (frozen key and a blind second reader) and not yet filed with Cyphersolver; figures are as recorded that day. Others have since filed overlapping work on some of these letters, and the README lists which files overlap. 
+ Readings and English translations were produced with an AI model and have not been checked by native readers of the source languages. Manuscript images are not included. 
+
+KEYWORDS: 
+NOTES: 
+
+FILES:
+decipherments-2026-bundle-v8-16Nov-corsi633.tar.xz 21820
+decipherments-2026-bundle-v6-part1-targets.tar.xz 2844932
+McBratney-Cyphersolver-contributions-Nov2026.pdf 61815
+decipherments-2026-evidence-bundle.tar.gz 1412273
+decipherments-2026-bundle-v6-part2-unfiled_10Nov2026.tar.gz 294104
+decipherments-2026-bundle-v7-16Nov-siblings.tar.xz 463992
