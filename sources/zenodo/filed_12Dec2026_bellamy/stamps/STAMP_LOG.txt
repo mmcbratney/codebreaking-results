@@ -1,0 +1,9 @@
+label: Zenodo record 25121064 (Bellamy 1729) copy for results page
+made: 2026-12-12T10:41:48Z
+files: 1
+manifest sha256: 61ace8d2ec601710313b9abc6724cf0f998566d1d6163ed498122f77c1114de8
+rfc3161 sectigo: http 200; Time stamp: Dec 12 10:41:48 2026 GMT
+rfc3161 freetsa: http 500; 
+rfc3161 digicert: http 200; Time stamp: Dec 12 10:41:48 2026 GMT
+rfc3161 globalsign: http 200; Time stamp: Dec 12 10:41:49 2026 GMT
+opentimestamps: MANIFEST.sha256.ots submitted (pending Bitcoin confirmation)

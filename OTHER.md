@@ -8,6 +8,7 @@ Last built 11 Dec 2026; updated 12 Dec 2026 (Brisbane). AI-assisted work; no per
 - Nulls: Tarmon West; N17 follow-up (0 candidates); P15 B4 (already linked) [derived: summary of the lines below].
 - Leads still open: the Wales open candidate, 3 LIKELY and 6 POSSIBLE Irish notices (P12), and two printed texts (P15 B3a, and P1, weaker) [derived: summary of the lines below].
 - Filed on Zenodo 11-12 Dec 2026: eight old measurements rechecked against modern data (Australian and South American compass readings, Plassey, Wallal, Arthur's Seat, Challenger, One Ton Depot, Neumayer), each a check, filed, not peer reviewed [derived: summary of the lines below].
+- Filed on Zenodo 12 Dec 2026 (evening): a first transcription of Bellamy's 1729 Bengal weather register, a known record, filed, not peer reviewed [derived: summary of the lines below].
 
 ## Archaeology and landscape
 
@@ -51,6 +52,7 @@ From 12 Dec 2026 we stopped running pure accuracy re-checks of already published
 - **Check: Neumayer's magnetic survey of Victoria (1858-64).** Filed 2026-12-12. 239 station entries transcribed, 153 placed by gazetteer rules; none in HISTMAG under our rule; median difference from gufm1 0.30° against 0.63° for the best 1% of 5,000 shuffles (p = 0.0002) [sourced: O18]. Filed, not peer reviewed: [10.5281/zenodo.25107082](https://doi.org/10.5281/zenodo.25107082). AI-checked; no person checked each record by hand.
 - **Check: USS Tuscarora piano-wire soundings (1873-74) against GEBCO, cast by cast.** Filed 2026-12-12. 483 rows transcribed; on modern multibeam cells 213 of 334 casts within 10% of GEBCO (63.8%); shuffles 0 of 5,000 at two seeds. A measurement, not a find; the Kuril-trench maximum comparison is not new [sourced: O20]. Filed, not peer reviewed: [10.5281/zenodo.25108701](https://doi.org/10.5281/zenodo.25108701). AI-checked; no person checked each record by hand.
 - **Check: Strzelecki's 1845 table of altitudes against SRTM.** Filed 2026-12-12. All 220 rows transcribed; 34 named summits compared: median absolute error 198 ft, 17 of 34 within 200 ft; a blind second AI reading agrees on 219 of 220 heights. A measurement record, not a find; Havard (1939) could not be read and is the main prior-art risk [sourced: O20]. Filed, not peer reviewed: [10.5281/zenodo.25109546](https://doi.org/10.5281/zenodo.25109546). AI-checked; no person checked each record by hand.
+- **Check: Bellamy's daily weather register, Bengal 1729 (Royal Society MA/52/2), first transcription.** Filed 2026-12-12. A first transcription of a known record, not a newly discovered record. 730 rows (two readings a day, 1 Jan to 31 Dec 1729, Old Style); 729 rows carry a readable main thermometer figure; 28 doubtful readings flagged. A blind second AI reading of four pages chosen at random (120 rows) agreed on 120/120 main thermometer figures and 118/120 wind directions. The thermometer scale is not known or calibrated; no claim is made that it is the earliest record of its kind. Not a find [sourced: O22]. Filed, not peer reviewed: [10.5281/zenodo.25121064](https://doi.org/10.5281/zenodo.25121064). AI-checked; no person checked each record by hand.
 
 ## Sources
 
@@ -77,3 +79,4 @@ All files below are hash-checked against their stamped MANIFEST.sha256.
 - O19: Zenodo 23949770 (Maranda, created 4 Nov 2026), description and TRANSCRIPTION_v13.md lines 52-53, read 12 Dec 2026; copies in /home/claude/corrections_12Dec_v1_0/ (stamp corrections_12Dec_v1_0/stamps, Sectigo 11 Dec 2026 23:16:57 GMT).
 - O20: Zenodo API records 25108701 and 25109546 (filed 12 Dec 2026), fetched 12 Dec 2026; copies in sources/zenodo/filed_11-12Dec2026/; stamped 12 Dec 2026 03:54 UTC (manifest 23239e16).
 - O21: Kyd trial log and blind-reading comparisons (kyd_trial_v1_0), each stamped 12 Dec 2026 before use; not published.
+- O22: Zenodo API record 25121064 (published 2026-12-12T10:39:41Z), read back 12 Dec 2026; copy in sources/zenodo/filed_12Dec2026_bellamy/; stamped 12 Dec 2026 10:41:48 UTC (manifest 61ace8d2).
