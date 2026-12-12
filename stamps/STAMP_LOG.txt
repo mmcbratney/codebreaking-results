@@ -5,3 +5,5 @@ manifest sha256: 7481edf7b287b4594612674a04f37cf087a8d339f6231890ce671ad05b1969d
 rfc3161 sectigo: http 200; Time stamp: Dec 11 04:52:20 2026 GMT
 rfc3161 freetsa: http 500; 
 opentimestamps: MANIFEST.sha256.ots submitted (pending Bitcoin confirmation)
+backfill rfc3161 digicert: http 200; Time stamp: Dec 11 22:51:33 2026 GMT
+backfill rfc3161 globalsign: http 200; Time stamp: Dec 11 22:51:34 2026 GMT
