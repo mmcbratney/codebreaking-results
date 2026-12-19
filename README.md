@@ -6,6 +6,8 @@ Malcolm McBratney (Brisbane, Australia), working with AI agents (chiefly Claude,
 
 Last built 11 Dec 2026 (Brisbane).
 
+Updated 19 Dec 2026: in MATHS.md, a correction to the A403328 author declaration (the sentence saying the author checked every step is withdrawn; the corrected Zenodo version is prepared and not yet uploaded), proofs claimed but not filed for A401496, A400216-A400218 and A403338, and items found not first or already known (A402341, A403084 and six others). AI-checked; no person has checked this by hand.
+
 Updated 12 Dec 2026 (afternoon): A403328 proof version 1.4 in MATHS.md; Tuscarora and Strzelecki measurement records and the Kyd river-register lead in OTHER.md.
 
 Earlier 12 Dec 2026: Mazzini 1859 cipher postscript (PR #1935, under review, decoded, not read) and the quemnovit1627 key confirmation (PR #1785, merged) in CIPHERS.md; three maths results in MATHS.md and eight old measurements rechecked in OTHER.md, all filed on Zenodo on 11-12 Dec 2026, not peer reviewed.

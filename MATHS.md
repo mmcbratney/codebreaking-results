@@ -1,6 +1,6 @@
 # Maths: OEIS submissions
 
-Last built 11 Dec 2026; updated 12 Dec 2026 (Brisbane). AI-assisted work; no person checked each value by hand.
+Last built 11 Dec 2026; updated 12 Dec 2026 and 19 Dec 2026 (Brisbane). AI-assisted work; no person checked each value by hand.
 
 ## Bottom line
 
@@ -62,11 +62,48 @@ How many new terms each DATA extension adds was not counted for this page.
 | Filed | What | Key figure | Record |
 |---|---|---|---|
 | 2026-12-11 | Width bounds for two open 11-omino rectangle-tiling cases (fcf040, f8f880; drakou111 Rectifiable Polyominoes catalogue). Two separately written solvers agree on every width; no open case is settled and no tiling was found. AI-checked; no person checked each record by hand. | fcf040: no rectangle of width 45 or less, so at least 230 copies (catalogue: at least 201); f8f880: no rectangle of width 37 or less, so at least 152 copies [sourced: Z2] | Filed, not peer reviewed: [10.5281/zenodo.25092012](https://doi.org/10.5281/zenodo.25092012) |
-| 2026-12-11 | Proof that [A403328](https://oeis.org/A403328)(n) = [A403267](https://oeis.org/A403267)(n) for all n >= 7 (maximum permanent of Hessenberg-Toeplitz matrices on 1..n+1), settling Fatih Sik's conjecture on A403328. An isolated AI referee found no error; no person has refereed it. AI-checked; no person checked each record by hand. | All n >= 7; two independent programs agree for n = 2..120 [sourced: Z2] | Preprint, filed, not peer reviewed: [10.5281/zenodo.25092096](https://doi.org/10.5281/zenodo.25092096). Latest version 1.4 (paper v0.5, 12 Dec 2026): [10.5281/zenodo.25110793](https://doi.org/10.5281/zenodo.25110793) |
+| 2026-12-11 | Proof that [A403328](https://oeis.org/A403328)(n) = [A403267](https://oeis.org/A403267)(n) for all n >= 7 (maximum permanent of Hessenberg-Toeplitz matrices on 1..n+1), settling Fatih Sik's conjecture on A403328. An isolated AI referee found no error; no person has refereed it. AI-checked; no person checked each record by hand. | All n >= 7; two independent programs agree for n = 2..120 [sourced: Z2] | Preprint, filed, not peer reviewed: [10.5281/zenodo.25092096](https://doi.org/10.5281/zenodo.25092096). Latest version 1.4 (paper v0.5, 12 Dec 2026): [10.5281/zenodo.25110793](https://doi.org/10.5281/zenodo.25110793). Correction, 19 Dec 2026: the author declaration in version 1.4 is withdrawn; see the 19 Dec 2026 correction below [sourced: M5] |
 | 2026-12-12 | New term and bound for [A401614](https://oeis.org/A401614) (minimal self-describing skyline). Two exhaustive searches; both reproduce all 36 published terms. Confirms a(n+1) >= a(n)+2 at n = 35 and 36: a term check, not a proof. AI-checked; no person checked each record by hand. | a(36) = 126; a(37) >= 128 [sourced: Z2] | Filed, not peer reviewed; not accepted by the OEIS: [10.5281/zenodo.25106856](https://doi.org/10.5281/zenodo.25106856) |
-| 2026-12-12 | A403328 proof, versions 1.3 and 1.4 (paper v0.4 and v0.5). Corollary 7 corrected to n >= 2 after an independent review; cites T. Goy (2019) for the permanent recurrence and the later Lean 4 proof by E. Bunel Horriere, which is a different argument and does not check this one. Not peer reviewed and not independently checked by another person. | Corollary 7: n >= 2 (n = 1 gives 2, OEIS has 1) [sourced: Z3] | Filed, not peer reviewed: [10.5281/zenodo.25110793](https://doi.org/10.5281/zenodo.25110793) |
+| 2026-12-12 | A403328 proof, versions 1.3 and 1.4 (paper v0.4 and v0.5). Corollary 7 corrected to n >= 2 after an independent review; cites T. Goy (2019) for the permanent recurrence and the later Lean 4 proof by E. Bunel Horriere, which is a different argument and does not check this one. Not peer reviewed and not independently checked by another person. | Corollary 7: n >= 2 (n = 1 gives 2, OEIS has 1) [sourced: Z3] | Filed, not peer reviewed: [10.5281/zenodo.25110793](https://doi.org/10.5281/zenodo.25110793). Correction, 19 Dec 2026: the author declaration in this version is withdrawn; see the 19 Dec 2026 correction below [sourced: M5] |
 
 ## Sources for the 12 Dec additions
 
 - Z2: Zenodo API records 25092012, 25092096 and 25106856, fetched 12 Dec 2026; copies in sources/zenodo/filed_11-12Dec2026/. Not stamped before this update.
 - Z3: Zenodo API record 25110793 (version 1.4), fetched 12 Dec 2026; same folder; stamped 12 Dec 2026 03:54 UTC (manifest 23239e16).
+
+## Correction, 19 Dec 2026: A403328 author declaration
+
+- **The sentence saying the author checked every step is withdrawn.** The public Zenodo version 1.4 (paper v0.5, record 25110793) says "The author has read and checked every step of the proof". That sentence is wrong and is withdrawn. The author is not a mathematician and has not verified the proof by hand. AI tools (Claude models) produced the proof, the text and the programs, and AI referees reviewed it. No other person has checked it [sourced: M5].
+- Paper v0.7 (19 Dec 2026) corrects the declaration. It now reads: "The author is not a mathematician and has not verified the proof independently by hand. No other person has checked it." That is the only change from v0.6 to v0.7; no mathematics, table, reference or number changed [sourced: M5].
+- A Zenodo update carrying paper v0.7 is prepared and NOT yet uploaded. Until it is, version 1.4 on Zenodo still shows the withdrawn sentence [sourced: M5].
+- **Later records by E. Bunel Horriere go further than ours.** Zenodo records 25106912 (v1.0.0, created 11 Dec 2026 22:03 UTC, about 8.5 hours after our first deposit, record 25092096, 11 Dec 2026 13:29 UTC), 25107722 (v2.0.0, 11 Dec 2026), 25151150 (v3.0.0, 13 Dec 2026) and 25155059 (v4.0.0, 13 Dec 2026). Across these versions Bunel Horriere proves more than the equality: that the maximiser is unique for n >= 3, a sharp gap bound, and the top three and top r values. They credit our deposit for the first proof [sourced: M6].
+- Bunel Horriere's Lean 4 proof is the machine-checked one. Ours is a written proof that no proof assistant and no person has checked. Bunel Horriere's files were skimmed for these points, not read line by line [sourced: M6].
+- An AI referee re-read the proof on 19 Dec 2026 and reported no mathematical error (19 code checks, 0 failures). An AI check is not a referee's check [sourced: M6a].
+
+## 19 Dec 2026: proofs claimed, not filed
+
+Nothing in this section is on Zenodo or at the OEIS. Each item is a claim only: not filed, not peer reviewed, and no person has checked it. The proofs themselves are not given here. The live OEIS pages were not read; the entries were read from the oeisdata GitHub mirror (commit f18a7c94, 18 Dec 2026) [sourced: M8].
+
+- **[A401496](https://oeis.org/A401496) (labelled Riordan graphs of order n whose complement, with the same labelling, is also Riordan): closed form.** Statement: a(1) = 1 and a(n) = 2 + Sum_{s=1..n-2} 2^floor(3s/2) for n >= 2 [sourced: M7]. Proof claimed; an isolated AI referee found it sound after repairs (2 repairable and 7 cosmetic defects, all wording or sourcing; 0 fatal; 2 + 7 = 9); the referee's own brute force agrees for n = 1..15; outside AI referees pending; not filed, not peer reviewed; no person has checked it [sourced: M9].
+- A401496, limits: the referee could not verify the entry's formula line that refers to A113836, because the definition of A113836 was not sourced. One printed formula line in the OEIS mirror entry (revision #9, 4 Nov 2026) is malformed: it reads "a(2*k) = (108^(k-1) + 4)/7 and a(2*k+1) = (38^k + 4)/7", which gives 5/7 at k = 1 and so cannot be meant as printed. Why it is malformed is a guess and is not settled [sourced: M9].
+- **[A400216](https://oeis.org/A400216), [A400217](https://oeis.org/A400217), [A400218](https://oeis.org/A400218) (Boerdijk-Coxeter helix coordinates): the three conjectured generating functions verified.** Proof claimed. Routine. Self-refereed only (the review was by the same AI agent that wrote the proof); not filed, not peer reviewed; no person has checked it [sourced: M7].
+- **[A403338](https://oeis.org/A403338): a(n) is divisible by 144 for all n >= 1.** Proof claimed for the entry's "Empirical" line. Small. Self-refereed only; not filed, not peer reviewed; no person has checked it [sourced: M7]. Not checked: two printed sources on these series (Andrews and Berndt, Ramanujan's Lost Notebook Part II, chapter 14; Berndt and Yee) that may already contain the remark [sourced: M8].
+- Prior-art searches for these 3 items (the 5 sources listed in M8, 19 Dec 2026) found no earlier proof. A proof may exist where these searches do not reach: Google Scholar, GitHub code search and the live OEIS pages were not checked [sourced: M8].
+
+### Not first / already known (19 Dec 2026)
+
+- **[A402341](https://oeis.org/A402341): not first.** Levinstein proved it first (Zenodo [24552348](https://doi.org/10.5281/zenodo.24552348), created 26 Nov 2026). Our re-proof is dropped. It was written before the prior-art search was run, which was our error of process [sourced: M7, M8].
+- **[A403084](https://oeis.org/A403084): already known.** The entry's "Empirical" line, a(n) == p(11n) (mod 11), is a 1954 theorem of Atkin and Swinnerton-Dyer, as quoted by Bilgici and Ekin (Int. J. Contemp. Math. Sci. 9, 2014, Theorem 1.1). Not re-proved by us. The 1954 paper itself was not opened [sourced: M8].
+- **Six further candidates were already settled or claimed by others and were dropped** (seven with A402341 above; 6 + 1 = 7 [derived]): A403080 (Uthkarsha, Zenodo 25142667, 13 Dec 2026, claimed); A402918 (Malek, Zenodo 25321204, 17 Dec 2026, claimed); A400778 (Shtabtsovsky, Zenodo 24546586, 26 Nov 2026; Fan, Zenodo 24655465, 29 Nov 2026); A403164 (Delssin, Zenodo 25135387, 12 Dec 2026, a proposed proof awaiting review); A401899 (Jandhyala, Zenodo 24718634, 1 Dec 2026; Das, Zenodo 24635696, 30 Nov 2026); A400701 with A374338 (Ma, Zenodo 24483900 and 24483571, 23 Nov 2026). The titles and descriptions of these records were read; their files were not opened [sourced: M8].
+- The checks above were done with AI tools; no person checked each record by hand.
+
+## Sources for the 19 Dec additions
+
+Each folder below carries four RFC 3161 time-stamps (Sectigo, FreeTSA, DigiCert, GlobalSign) made on 19 Dec 2026; OpenTimestamps failed on all four folders. Only M8 is copied here; the other files are cited by path and hash.
+
+- M5: /home/claude/lead/stamped/F1_v1_0/A403328_v0_7/CHANGES A403328 Proof Paper v0.7 19Dec2026.md, items 1, 2, 5, 6, 7 and 18 (sha256 7d3efc41...; stamp F1_v1_0/stamps, Sectigo 19 Dec 2026 04:20:13 GMT, manifest 3cedc993).
+- M6: /home/claude/lead/stamped/P1_A403328_v0_6/PRIOR_ART P1 A403328 v1.0 19Dec2026.md, bottom line items 1-2 and query rows 4, 6, 7, 8, 9 (sha256 81b4cf60...; stamp P1_A403328_v0_6/stamps, Sectigo 19 Dec 2026 03:11:35 GMT, manifest 64a89a77).
+- M6a: /home/claude/lead/stamped/P1_A403328_v0_6/REFEREE Report A403328 Proof Paper v0.3 19Dec2026.md, verdict items 1-4 (same stamp as M6).
+- M7: /home/claude/lead/stamped/M1/README.md, bottom line items 1-6 and "The three proved statements" (sha256 25a440b1...; stamp M1/stamps, Sectigo 19 Dec 2026 08:27:03 GMT, manifest d1312269).
+- M8: /home/claude/lead/stamped/M1/PRIOR_ART.md, the table of the ten best candidates and the detail sections (sha256 8b1c7df5...; same stamp as M7). Copy: sources/oeis/2026-12-19/M1_PRIOR_ART_v1_0_19Dec2026.md.
+- M9: /home/claude/lead/stamped/M1_referee/A401496 Referee Report v1.0 19Dec2026.md, bottom line, sections 2, 5 and 7 (sha256 b79cfd2f...; stamp M1_referee/stamps, Sectigo 19 Dec 2026 08:37:56 GMT, manifest 45bcaab8). "Outside AI referees pending" is the project lead's status on 19 Dec 2026 and is not in a stamped file.
