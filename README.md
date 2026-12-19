@@ -6,7 +6,7 @@ Malcolm McBratney (Brisbane, Australia), working with AI agents (chiefly Claude,
 
 Last built 11 Dec 2026 (Brisbane).
 
-Updated 19 Dec 2026: in MATHS.md, a correction to the A403328 author declaration (the sentence saying the author checked every step is withdrawn; the corrected Zenodo version is prepared and not yet uploaded), three proofs written here on 19 Dec that turned out not to be first (A401496, A403338, A400216-A400218: earlier proofs are public on GitHub; an earlier version of this page posted the same day wrongly listed them as claimed), and other items found not first or already known (A402341, A403084 and six others). AI-checked; no person has checked this by hand.
+Updated 19 Dec 2026: in MATHS.md, a correction to the A403328 author declaration (the sentence saying the author checked every step is withdrawn; the corrected Zenodo version 1.5 was published the same day, 10.5281/zenodo.25414699), three proofs written here on 19 Dec that turned out not to be first (A401496, A403338, A400216-A400218: earlier proofs are public on GitHub; an earlier version of this page posted the same day wrongly listed them as claimed), and other items found not first or already known (A402341, A403084 and six others). AI-checked; no person has checked this by hand.
 
 Updated 12 Dec 2026 (afternoon): A403328 proof version 1.4 in MATHS.md; Tuscarora and Strzelecki measurement records and the Kyd river-register lead in OTHER.md.
 
