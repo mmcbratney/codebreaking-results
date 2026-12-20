@@ -1,6 +1,6 @@
 # Other leads and checks, nulls included
 
-Last built 11 Dec 2026; updated 12 Dec 2026 (Brisbane). AI-assisted work; no person checked each record by hand. Each line says plainly whether it is a lead, a null or a check. None of these is a find. No site coordinates are given.
+Last built 11 Dec 2026; updated 12 Dec 2026 and 20 Dec 2026 (Brisbane). AI-assisted work; no person checked each record by hand. Each line says plainly whether it is a lead, a null or a check. None of these is a find. No site coordinates are given.
 
 ## Bottom line
 
@@ -54,6 +54,10 @@ From 12 Dec 2026 we stopped running pure accuracy re-checks of already published
 - **Check: Strzelecki's 1845 table of altitudes against SRTM.** Filed 2026-12-12. All 220 rows transcribed; 34 named summits compared: median absolute error 198 ft, 17 of 34 within 200 ft; a blind second AI reading agrees on 219 of 220 heights. A measurement record, not a find; Havard (1939) could not be read and is the main prior-art risk [sourced: O20]. Filed, not peer reviewed: [10.5281/zenodo.25109546](https://doi.org/10.5281/zenodo.25109546). AI-checked; no person checked each record by hand.
 - **Check: Bellamy's daily weather register, Bengal 1729 (Royal Society MA/52/2), first transcription.** Filed 2026-12-12. A first transcription of a known record, not a newly discovered record. 730 rows (two readings a day, 1 Jan to 31 Dec 1729, Old Style); 729 rows carry a readable main thermometer figure; 28 doubtful readings flagged. A blind second AI reading of four pages chosen at random (120 rows) agreed on 120/120 main thermometer figures and 118/120 wind directions. The thermometer scale is not known or calibrated; no claim is made that it is the earliest record of its kind. Not a find [sourced: O22]. Filed, not peer reviewed: [10.5281/zenodo.25121064](https://doi.org/10.5281/zenodo.25121064). AI-checked; no person checked each record by hand.
 
+## Ships and records identified (filed on Zenodo, 20 Dec 2026)
+
+- **Check: identification of the brig Freden of Gothenburg, lost on the Goodwin Sand in October 1787, in Swedish Board of Trade records.** Filed 2026-12-20. Lloyd's List of 16 October 1787 reports the loss of "the Freden, Kyer, from Gottenburg to Newry" on the Goodwin Sand, crew saved. The research note suggests she is the brig Freden of Gothenburg, 98 1/2 lasts, master Petter Andersson Kierr (Kjerr), whose sea pass (No 235) and fribrev (No 702) in the Kommerskollegium records at Riksarkivet were issued in September 1787 for "Irland och widare"; the fribrev names her owners [sourced: O23]. A documentary identification, not a wreck-site claim and not a find: cargo unknown, wreck site not placed. Each entry transcribed twice from the page images by AI agents (Claude, Anthropic), once blind [sourced: O23]. Filed, not peer reviewed (version 1.1): [10.5281/zenodo.25439762](https://doi.org/10.5281/zenodo.25439762). AI-checked; no person has checked this by hand.
+
 ## Sources
 
 All files below are hash-checked against their stamped MANIFEST.sha256.
@@ -80,3 +84,4 @@ All files below are hash-checked against their stamped MANIFEST.sha256.
 - O20: Zenodo API records 25108701 and 25109546 (filed 12 Dec 2026), fetched 12 Dec 2026; copies in sources/zenodo/filed_11-12Dec2026/; stamped 12 Dec 2026 03:54 UTC (manifest 23239e16).
 - O21: Kyd trial log and blind-reading comparisons (kyd_trial_v1_0), each stamped 12 Dec 2026 before use; not published.
 - O22: Zenodo API record 25121064 (published 2026-12-12T10:39:41Z), read back 12 Dec 2026; copy in sources/zenodo/filed_12Dec2026_bellamy/; stamped 12 Dec 2026 10:41:48 UTC (manifest 61ace8d2).
+- O23: Zenodo API record 25439762 (version 1.1, published 20 Dec 2026), fetched 20 Dec 2026; copies in sources/zenodo/filed_20Dec2026/ and /home/claude/lead/out/SITES_20Dec/sources/ (stamp SITES_20Dec/sources/stamps, Sectigo 20 Dec 2026 05:36:33 GMT, manifest 3de6213d).

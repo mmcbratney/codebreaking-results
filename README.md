@@ -6,6 +6,8 @@ Malcolm McBratney (Brisbane, Australia), working with AI agents (chiefly Claude,
 
 Last built 11 Dec 2026 (Brisbane).
 
+Updated 20 Dec 2026: four records filed on Zenodo on 20 Dec 2026, each filed, not peer reviewed. In MATHS.md: proofs for A363041 (10.5281/zenodo.25439826; OEIS edit submitted for review), proofs for A383915, A386849 and A383776 (10.5281/zenodo.25439874) and corrections to comments in A370753 (10.5281/zenodo.25440061). In OTHER.md: an identification of the brig Freden of Gothenburg, lost on the Goodwin Sand in 1787 (10.5281/zenodo.25439762). AI-checked; no person has checked this by hand.
+
 Updated 19 Dec 2026: in MATHS.md, a correction to the A403328 author declaration (the sentence saying the author checked every step is withdrawn; the corrected Zenodo version 1.5 was published the same day, 10.5281/zenodo.25414699), three proofs written here on 19 Dec that turned out not to be first (A401496, A403338, A400216-A400218: earlier proofs are public on GitHub; an earlier version of this page posted the same day wrongly listed them as claimed), and other items found not first or already known (A402341, A403084 and six others). AI-checked; no person has checked this by hand.
 
 Updated 12 Dec 2026 (afternoon): A403328 proof version 1.4 in MATHS.md; Tuscarora and Strzelecki measurement records and the Kyd river-register lead in OTHER.md.
